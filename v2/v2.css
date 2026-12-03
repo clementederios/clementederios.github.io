@@ -120,6 +120,7 @@ main { min-height: 70vh; outline: none; }
 .block .gallery { margin-top: 24px; }
 .gallery { columns: 3 260px; column-gap: clamp(10px, 1.4vw, 18px); padding: 0 var(--pad); }
 .block .gallery { padding: 0; columns: 2 240px; }
+.gallery.single, .block .gallery.single { columns: 1; }
 .gallery .it { break-inside: avoid; margin: 0 0 clamp(10px, 1.4vw, 18px); background: var(--card); border-radius: 3px; overflow: hidden; cursor: zoom-in; position: relative; }
 .gallery .it img, .gallery .it video { width: 100%; height: auto; opacity: 0; transition: opacity .8s var(--ease), transform 1.2s var(--ease); transform: scale(1.02); }
 .gallery .it.ok img, .gallery .it.ok video { opacity: 1; transform: none; }

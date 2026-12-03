@@ -11,13 +11,14 @@
     'errante-x-pablo-del-cielo': { cat: 'collab', year: '2024', role: 'Concepción y gestión de proyecto', brand: 'Errante × Garfield × Pablo Delcielo' },
     'cobranding': { cat: 'collab', year: '2023–2026', role: 'Briefs, licencias y aprobaciones', brand: 'Zoo York · Errante · Paramount · VIZ Media', wide: true },
     'optimizacion': { cat: 'procesos', year: '2023–2026', role: 'Diseño de sistemas, datos e IA', brand: 'Sportex' },
+    'gestion-equipos': { cat: 'procesos', year: '2019–2027', role: 'Liderazgo del área de Marketing', brand: 'Sportex · 5 marcas', wide: true },
     'fun': { cat: 'ilustracion', year: '2012', role: 'Ilustración y animación', brand: 'Absolut Unique' },
     'ripley': { cat: 'ilustracion', year: '—', role: 'Ilustración animada, campaña', brand: 'Ripley.cl' },
     'index': { cat: 'ilustracion', year: '—', role: 'Animación', brand: 'Index' },
     'grolschxfaxxi': { cat: 'ilustracion', year: '—', role: 'Animación', brand: 'Grolsch × Faxxi' },
     'format': { cat: 'ilustracion', year: '—', role: 'Diseño e ilustración', brand: 'FORMAT' }
   };
-  var CATS = [['all', 'Todo'], ['marca', 'Marca y campañas'], ['editorial', 'Editorial'], ['collab', 'Collabs'], ['procesos', 'Procesos y datos'], ['ilustracion', 'Ilustración y animación']];
+  var CATS = [['all', 'Todo'], ['marca', 'Marca y campañas'], ['editorial', 'Editorial'], ['collab', 'Collabs'], ['procesos', 'Equipos y procesos'], ['ilustracion', 'Ilustración y animación']];
   var WORK = P.filter(function (p) { return !p.hidden && !p.links; });
   var filter = 'all', lbList = [], lbIdx = 0;
 
@@ -87,7 +88,7 @@
 
     var about = el('section', 'about'); about.id = 'sobre';
     about.innerHTML = '<h2>Sobre mí</h2><div class="body">' + paras(bio) +
-      '<ul class="skills"><li>Dirección creativa</li><li>Branding</li><li>Campañas 360</li><li>Dirección de arte</li><li>Licencias y collabs</li><li>Ilustración y animación</li><li>UX y procesos</li><li>Datos e IA aplicada</li></ul></div>';
+      '<ul class="skills"><li>Dirección creativa</li><li>Branding</li><li>Campañas 360</li><li>Dirección de arte</li><li>Licencias y collabs</li><li>Ilustración y animación</li><li>Gestión de equipos</li><li>UX y procesos</li><li>Datos e IA aplicada</li></ul></div>';
     v.appendChild(about);
     v.appendChild(pressSection());
     swap(v);
@@ -178,6 +179,7 @@
   }
   function gallery(items, title) {
     var g = el('div', 'gallery');
+    if (items.length && items.every(function (x) { return x.w > x.h * 1.3; })) g.classList.add('single');
     items.forEach(function (im) {
       var d = el('div', 'it' + (im.video ? ' clip' : ''));
       d.style.aspectRatio = im.w + ' / ' + im.h;
