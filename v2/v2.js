@@ -11,7 +11,7 @@
     'errante-x-pablo-del-cielo': { cat: 'collab', year: '2024', role: 'Concepción y gestión de proyecto', brand: 'Errante × Garfield × Pablo Delcielo' },
     'cobranding': { cat: 'collab', year: '2023–2026', role: 'Briefs, licencias y aprobaciones', brand: 'Zoo York · Errante · NGX · Paramount · VIZ Media · Los Pitufos', wide: true },
     'optimizacion': { cat: 'procesos', year: '2023–2026', role: 'Diseño de sistemas, datos e IA', brand: 'Sportex' },
-    'gestion-equipos': { cat: 'procesos', year: '2019–2027', role: 'Liderazgo del área de Marketing', brand: 'Sportex · 5 marcas', wide: true },
+    'gestion-equipos': { cat: 'procesos', year: '2019–2027', role: 'Liderazgo del área de Marketing', brand: 'Sportex · 5 marcas', wide: true, cover: '10.jpg', fit: 'contain' },
     'fun': { cat: 'ilustracion', year: '2012', role: 'Ilustración y animación', brand: 'Absolut Unique' },
     'ripley': { cat: 'ilustracion', year: '—', role: 'Ilustración animada, campaña', brand: 'Ripley.cl' },
     'index': { cat: 'ilustracion', year: '—', role: 'Animación', brand: 'Index' },
@@ -38,6 +38,8 @@
   function cover(p) {
     var a = allImages(p).filter(function (x) { return !x.video; });
     if (!a.length) return null;
+    var mc = (META[p.slug] || {}).cover;
+    if (mc) { var f = a.filter(function (x) { return x.src.split('/').pop() === mc; })[0]; if (f) return f; }
     if ((META[p.slug] || {}).wide) { var l = a.filter(function (x) { return x.w > x.h * 1.15; })[0]; if (l) return l; }
     return a[0];
   }
@@ -85,6 +87,7 @@
       var m = META[p.slug] || {}, c = cover(p);
       var a = el('a', 'card' + (m.wide ? ' wide' : '')); a.href = '#/' + p.slug; a.dataset.cat = m.cat || '';
       var ph = el('div', 'ph');
+      if (m.fit === 'contain') ph.classList.add('contain');
       if (c) { var im = new Image(); im.src = c.src; im.alt = ''; im.loading = i < 4 ? 'eager' : 'lazy'; im.decoding = 'async'; ph.appendChild(im); }
       else ph.appendChild(el('div', 'type', '')), ph.style.background = 'var(--accent)';
       ph.appendChild(el('span', 'n', String(i + 1).padStart(2, '0')));
