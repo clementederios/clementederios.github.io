@@ -52,7 +52,7 @@
     v.innerHTML =
       '<section class="hero"><div class="hero-txt"><p class="kicker">Santiago de Chile · Disponible para proyectos</p>' +
       '<h1>Diseño, marca y <em>sistemas</em> que hacen crecer el trabajo creativo.</h1>' +
-      '<p class="lede">Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que potencian su performance comercial.</p>' +
+      '<p class="lede">Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que potencian su performance comercial. Mi trabajo es data-based: decido a partir de insights comerciales que reviso de forma regular y continua, en estrecha relación con los canales de venta.</p>' +
       '<a class="btn" href="#/trabajo">Ver trabajo ↓</a></div><a class="hero-media" href="#/errante-x-pablo-del-cielo" aria-label="Ver proyecto destacado"></a></section>' +
       '<div class="stats" role="list">' +
       '<div role="listitem"><b data-count="17" data-suffix="+">17+</b><span>años de diseño y marca</span></div>' +
