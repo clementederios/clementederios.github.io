@@ -32,9 +32,20 @@
     if (p.home && window.CLIENTS) {
       var band = document.createElement('div'); band.className = 'band';
       window.CLIENTS.forEach(function (g) {
-        var row = document.createElement('p');
-        var h = document.createElement('span'); h.className = 'bh'; h.textContent = g[0];
-        row.appendChild(h); row.appendChild(document.createTextNode(g[1].join(' · ')));
+        var row = document.createElement('div'); row.className = 'brow';
+        var h = document.createElement('span'); h.className = 'bh'; h.textContent = g[0]; row.appendChild(h);
+        var logos = document.createElement('div'); logos.className = 'logos';
+        var names = [];
+        g[1].forEach(function (it) {
+          if (it[1]) {
+            var m = it[1].split(':'), wh = m[1].split('x');
+            var im = document.createElement('img'); im.src = 'img/logos/' + m[0]; im.alt = it[0]; im.title = it[0];
+            im.width = Math.round(+wh[0] * 32 / +wh[1]); im.height = 32; im.loading = 'lazy';
+            logos.appendChild(im);
+          } else names.push(it[0]);
+        });
+        if (logos.children.length) row.appendChild(logos);
+        if (names.length) { var p = document.createElement('p'); p.textContent = names.join(' · '); row.appendChild(p); }
         band.appendChild(row);
       });
       content.appendChild(band);

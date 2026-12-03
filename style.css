@@ -33,8 +33,12 @@ a:hover { text-decoration: underline; }
 @media (max-width: 760px) { #content.home .txt { font-size: 15px; } }
 
 .band { max-width: 720px; margin: 34px 0 0; padding-top: 14px; border-top: 1px solid #ddd; }
-.band p { margin: 0 0 10px; font-size: 12px; line-height: 1.6; text-transform: uppercase; letter-spacing: .08em; }
-.band .bh { display: block; color: var(--mute); font-size: 10px; letter-spacing: .14em; margin-bottom: 2px; }
+.band .brow { margin: 0 0 18px; }
+.band p { margin: 6px 0 0; font-size: 11px; line-height: 1.6; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); }
+.band .bh { display: block; color: var(--mute); font-size: 10px; letter-spacing: .14em; margin-bottom: 8px; text-transform: uppercase; }
+.band .logos { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
+.band .logos img { height: 32px; width: auto; filter: grayscale(1); opacity: .85; mix-blend-mode: multiply; transition: filter .2s, opacity .2s; }
+.band .logos img:hover { filter: none; opacity: 1; }
 .post { margin: 0 0 64px; }
 .post .txt { margin-bottom: 18px; }
 .post .txt p:first-child { font-weight: 700; }

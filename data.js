@@ -117,10 +117,10 @@ window.PROJECTS = [
   }
 ];
 
-// Banda de marcas, licencias e instituciones (se muestra en Inicio).
+// Banda de marcas, licencias e instituciones. Cada ítem: [nombre, "logo.png:anchoxalto"] (logo opcional, en img/logos/).
 window.CLIENTS = [
-  ["Marcas", ["Zoo York", "Everlast", "Errante", "NGX", "Origin", "Absolut", "Ripley", "Grolsch", "Index", "Boykot"]],
-  ["Licencias", ["Iconix", "Paramount", "Nickelodeon", "MTV", "Comedy Central", "South Park", "Bob Esponja", "Garfield", "Hey Arnold!", "CatDog", "Angry Beavers", "Beavis and Butt-Head", "Jackass", "El Padrino", "Los Pitufos", "VIZ Media", "Naruto"]],
-  ["Artistas", ["Pablo Delcielo", "Alonefiles"]],
-  ["Instituciones", ["Gobierno de Chile", "Fundación Pablo Neruda", "Universidad Finis Terrae", "Galería Ooops", "Sportex"]]
+  ["Marcas", [["Zoo York", "zooyork.png:407x160"], ["Everlast", "everlast.png:252x160"], ["Errante", "errante.png:160x160"], ["NGX", "ngx.png:516x160"], ["Origin", "origin.png:213x160"], ["Sportshop", "sportshop.png:472x160"], ["Absolut", "absolut.png:334x160"], ["Ripley", "ripley.png:427x160"], ["Grolsch", "grolsch.png:348x160"], ["Index"], ["Boykot"]]],
+  ["Licencias", [["Iconix", "iconix.png:520x150"], ["Paramount", "paramount.png:200x160"], ["Nickelodeon", "nickelodeon.png:205x160"], ["MTV", "mtv.png:259x160"], ["Comedy Central", "comedycentral.png:463x160"], ["South Park", "southpark.png:520x62"], ["Garfield", "garfield.png:520x119"], ["Hey Arnold!", "heyarnold.png:520x75"], ["Beavis and Butt-Head", "beavis.png:520x151"], ["El Padrino", "godfather.png:234x160"], ["Los Pitufos", "smurfs.png:414x160"], ["VIZ Media", "viz.png:520x100"], ["Naruto", "naruto.png:375x160"], ["Bob Esponja"], ["Jackass"], ["CatDog"], ["Angry Beavers"]]],
+  ["Artistas", [["Pablo Delcielo"], ["Alonefiles"]]],
+  ["Instituciones", [["Gobierno de Chile", "gobierno.png:157x160"], ["Fundación Pablo Neruda"], ["Universidad Finis Terrae"], ["Galería Ooops"]]]
 ];
