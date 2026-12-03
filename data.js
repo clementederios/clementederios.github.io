@@ -18,8 +18,8 @@ window.PROJECTS = [
   },
   {
     slug: "zy-x-alone-files", title: "ZY x Alone Files",
-    text: "Zoo York x Alone Files. Cápsula hecha a partir de stock muerto de Zoo York —prendas que no se vendieron y habrían quedado guardadas— intervenidas a mano por Alonefiles con pintura y aerógrafo, llevando el graffiti a la ropa en clave de upcycling.\n\nLanzamiento en mayo de 2022 con lookbook, landing en el e-commerce, contenido para redes sociales y POP en tienda.",
-    images: "01.jpg:1920x1920 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:1599x2400 05.jpg:1599x2400 06.jpg:1599x2400 07.jpg:1599x2400 08.jpg:1599x2400 09.jpg:1599x2400 10.jpg:1599x2400 11.jpg:1599x2400 12.jpg:1599x2400 13.jpg:2388x1668 14.jpg:2388x1668 15.jpg:1920x600"
+    text: "Zoo York x Alone Files. Cápsula hecha a partir de stock muerto de Zoo York —prendas que no se vendieron y habrían quedado guardadas— intervenidas a mano por Alonefiles con pintura y aerógrafo, llevando el graffiti a la ropa en clave de upcycling.\n\nLanzamiento en mayo de 2022 con lookbook, landing en zooyork.cl, contenido para redes sociales y POP en tienda (pizarra Alonefiles en Mall Plaza Norte, agosto 2022).",
+    images: "01.jpg:1920x1920 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:1599x2400 05.jpg:1599x2400 06.jpg:1599x2400 07.jpg:1599x2400 08.jpg:1599x2400 09.jpg:1599x2400 10.jpg:1599x2400 11.jpg:1599x2400 12.jpg:1599x2400 13.jpg:2388x1668 14.jpg:2388x1668 15.jpg:1281x2405 16.jpg:1583x2110"
   },
   {
     slug: "errante-x-pablo-del-cielo", title: "Errante x Pablo del Cielo",
