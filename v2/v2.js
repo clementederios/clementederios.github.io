@@ -9,7 +9,7 @@
     'editorial-moda': { cat: 'editorial', year: '2023–2026', role: 'Dirección creativa y aprobación', brand: 'Errante · Everlast · NGX · Zoo York', wide: true },
     'zy-x-alone-files': { cat: 'collab', year: '2022', role: 'Concepto, lanzamiento y POP', brand: 'Zoo York × Alonefiles' },
     'errante-x-pablo-del-cielo': { cat: 'collab', year: '2024', role: 'Concepción y gestión de proyecto', brand: 'Errante × Garfield × Pablo Delcielo' },
-    'cobranding': { cat: 'collab', year: '2023–2026', role: 'Briefs, licencias y aprobaciones', brand: 'Zoo York · Errante · Paramount · VIZ Media', wide: true },
+    'cobranding': { cat: 'collab', year: '2023–2026', role: 'Briefs, licencias y aprobaciones', brand: 'Zoo York · Errante · NGX · Paramount · VIZ Media · Los Pitufos', wide: true },
     'optimizacion': { cat: 'procesos', year: '2023–2026', role: 'Diseño de sistemas, datos e IA', brand: 'Sportex' },
     'gestion-equipos': { cat: 'procesos', year: '2019–2027', role: 'Liderazgo del área de Marketing', brand: 'Sportex · 5 marcas', wide: true },
     'fun': { cat: 'ilustracion', year: '2012', role: 'Ilustración y animación', brand: 'Absolut Unique' },
@@ -57,6 +57,13 @@
       '<div role="listitem"><b data-count="300" data-suffix="+">300+</b><span>sesiones de fotos dirigidas</span></div>' +
       '<div role="listitem"><b data-count="9000" data-suffix="+">9.000+</b><span>imágenes de campaña</span></div>' +
       '<div role="listitem"><b data-count="4">4</b><span>marcas lideradas</span></div></div>';
+    if (window.CLIENTS) {
+      var names = []; window.CLIENTS.forEach(function (g) { g[1].forEach(function (n) { names.push(n); }); });
+      var track = names.map(function (n) { return '<span>' + esc(n) + '</span>'; }).join('');
+      var mq = el('section', 'marquee', '<p class="mq-label">Marcas, licencias e instituciones con las que he trabajado</p><div class="mq" aria-hidden="true"><div class="mq-track">' + track + track + '</div></div>' +
+        '<ul class="sr">' + window.CLIENTS.map(function (g) { return '<li>' + esc(g[0]) + ': ' + esc(g[1].join(', ')) + '</li>'; }).join('') + '</ul>');
+      v.appendChild(mq);
+    }
     var work = el('section', 'work'); work.id = 'trabajo';
     var head = el('div', 'work-head', '<h2>Trabajo seleccionado</h2>');
     var fl = el('div', 'filters'); fl.setAttribute('role', 'group'); fl.setAttribute('aria-label', 'Filtrar proyectos');
