@@ -29,6 +29,16 @@
     content.className = (p.home || p.big) ? 'home' : '';
     current = [];
     if (p.text) content.appendChild(txt(p.text));
+    if (p.home && window.CLIENTS) {
+      var band = document.createElement('div'); band.className = 'band';
+      window.CLIENTS.forEach(function (g) {
+        var row = document.createElement('p');
+        var h = document.createElement('span'); h.className = 'bh'; h.textContent = g[0];
+        row.appendChild(h); row.appendChild(document.createTextNode(g[1].join(' · ')));
+        band.appendChild(row);
+      });
+      content.appendChild(band);
+    }
     if (p.links) {
       var ul = document.createElement('ul'); ul.className = 'press';
       p.links.forEach(function (l) {

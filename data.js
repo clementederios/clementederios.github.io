@@ -13,14 +13,14 @@ window.PROJECTS = [
   },
   {
     slug: "cobranding", title: "Cobranding y Collabs",
-    text: "Cobranding y collabs, 2023–2026. Colaboraciones de licencia para Zoo York y Errante con Paramount —Nickelodeon, MTV, Comedy Central y Paramount Pictures— y VIZ Media. En cada cápsula defino el concepto y el brief de campaña, adapto la guía de estilo del licenciante a la de la marca y gestiono las aprobaciones de producto, fotografía y piezas digitales antes del lanzamiento en tiendas, e-commerce y redes.",
+    text: "Cobranding y collabs, 2023–2026. Colaboraciones de licencia para Zoo York, Errante y NGX con Paramount —Nickelodeon, MTV, Comedy Central y Paramount Pictures—, VIZ Media y Los Pitufos, además de líneas exclusivas para retail. En cada cápsula defino el concepto y el brief de campaña, adapto la guía de estilo del licenciante a la de la marca y gestiono las aprobaciones de producto, fotografía y piezas digitales antes del lanzamiento en tiendas, e-commerce y redes.",
     blocks: [
       { text: "ZY x Naruto «Street Shinobi» (Verano 2026)\n\nPrimera colaboración anime de Zoo York. El brief lo resume en una frase: Zoo York con Naruto, no merch de Naruto. La ciudad de noche —azoteas, callejones y neón— con modelos de skate e influencers, y piezas para Instagram, TikTok, mailing, web y POP. Aprobaciones con VIZ Media a través de su agente: fotografías, reels, sliders, mailing y stories pasaron por el sistema de aprobación del licenciante. Para el lanzamiento propuse dos eventos: «Hidden Leaf Night» y «The Ramen Party».",
         images: "01.jpg:1600x2400 02.jpg:2400x1600 03.jpg:1600x2400 04.jpg:1600x2400 05.jpg:1600x2400 06.jpg:2400x1600" },
       { text: "ZY x Bob Esponja (2024–2026)\n\nVarias entregas con Nickelodeon: la colección de Verano 2024, la cápsula de Invierno 2026 y «Artist Series – Fine Street Art» (Verano 2026), que reinterpreta a Bob Esponja como pintura de galería intervenida con graffiti, fotografiada en el taller del pintor José Benmayor. Se sumaron las cápsulas de Plankton y Calamardo.",
         images: "07.jpg:1600x2400 08.jpg:1600x2400 09.jpg:1600x2400 10.jpg:1568x2400 11.jpg:1600x2400 12.jpg:2400x1600 13.jpg:1600x2400 14.jpg:1600x2400 15.jpg:1600x2400 16.jpg:1600x2400 17.jpg:2400x1599 18.jpg:1599x2400 19.jpg:1599x2400 20.jpg:1600x2400" },
-      { text: "ZY x South Park (2024–2026)\n\nLanzada en Invierno 2024 con dirección de fotografía propia —fondo naranja South Park, flash y luz cálida— y la campaña «New in South Park» en orgánico, ads y tiendas. Siguió con la cápsula de Kenny (Invierno 2025) y la editorial de Verano 2025.",
-        images: "21.jpg:1599x2400 22.jpg:1599x2400 23.jpg:1599x2400 24.jpg:1600x2400 25.jpg:1600x2400 26.jpg:2400x1599 27.jpg:1600x2400" },
+      { text: "ZY x South Park (2024–2026)\n\nLanzada en Invierno 2024 con dirección de fotografía propia —fondo naranja South Park, flash y luz cálida— y la campaña «New in South Park» en orgánico, ads y tiendas. Siguió con la cápsula de Kenny (Invierno 2025), la editorial de Verano 2025 y la cápsula de Toallín.",
+        images: "21.jpg:1599x2400 22.jpg:1599x2400 23.jpg:1599x2400 24.jpg:1600x2400 25.jpg:1600x2400 26.jpg:2400x1599 27.jpg:1600x2400 70.jpg:1599x2400 71.jpg:1600x2400" },
       { text: "ZY x El Padrino (Invierno 2026)\n\nCápsula con Paramount Pictures: poleras y prendas con gráficas de la película, editorial y deck de presentación para ventas.",
         images: "28.jpg:1600x2400 29.jpg:1600x2400 30.jpg:1600x2400 31.jpg:1600x2400" },
       { text: "ZY x Jackass (Verano 2025)\n\nColaboración con MTV que lleva el espíritu de Jackass a la ropa de skate de Zoo York, con editorial y video para redes.",
@@ -29,6 +29,14 @@ window.PROJECTS = [
         images: "36.jpg:1601x2400 37.jpg:2400x1600 38.jpg:1600x2400 39.jpg:1600x2400" },
       { text: "Errante x Nick 90s (2024)\n\nGarfield, Angry Beavers y CatDog. Escribí el brief de la colección de Invierno 2024 para potenciar las collabs en punto de venta y digital: editorial en estudio con fondos en los colores de cada personaje e intervenciones gráficas, en un tono nostálgico y con humor. Producto aprobado con Paramount.",
         images: "40.jpg:1601x2400 41.jpg:1601x2400 42.jpg:1601x2400 43.jpg:1601x2400 44.jpg:1601x2400 45.jpg:1601x2400 46.jpg:1601x2400 47.jpg:1601x2400" },
+      { text: "MTV: NGX x MTV y Errante x Beavis and Butt-Head (2023)\n\nDos cápsulas con MTV en la misma temporada: NGX x MTV (Verano 2023), una editorial de estudio en violeta con el logo de MTV como protagonista, y Errante x Beavis and Butt-Head (Invierno 2023), con poleras, chaquetas y una sesión que juega con el humor de la serie, trabajada con la guía de estilo del licenciante.",
+        images: "48.jpg:1600x2400 49.jpg:1600x2400 50.jpg:1600x2400 51.jpg:1600x2400 52.jpg:2400x1605 53.jpg:1605x2400 54.jpg:2400x1605 55.jpg:1601x2400" },
+      { text: "Errante x Los Pitufos (2025–2026)\n\nDos temporadas de cápsula con Los Pitufos para Errante: gráficas de los personajes en clave streetwear y editoriales en estudio oscuro para e-commerce y redes.",
+        images: "56.jpg:1600x2400 57.jpg:1601x2400 58.jpg:1601x2400 59.jpg:2400x1600 60.jpg:2400x1600" },
+      { text: "Errante x Garfield (2025–2026)\n\nTras la colaboración con Pablo Delcielo, Garfield siguió como licencia de Errante: la cápsula de Verano 2025 con fondos naranjos y la de Invierno 2026, una editorial alrededor de la mesa —lasaña incluida— que lleva el humor del personaje a la sesión.",
+        images: "61.jpg:1600x2400 62.jpg:1600x2400 63.jpg:1601x2400 64.jpg:1600x2400 65.jpg:1600x2400 66.jpg:2400x1600" },
+      { text: "Zoo York x Ripley (2023)\n\nLínea exclusiva de Zoo York para Ripley en Verano 2023: colección y editorial propias para el retailer.",
+        images: "67.jpg:1601x2400 68.jpg:1601x2400 69.jpg:1601x2400" },
       { text: "Guías de estilo y aprobaciones\n\nTrabajo con las guías de marca internacionales de Zoo York (Iconix), los brand books de Everlast, NGX y Errante y las guías de estilo de cada licencia, como Garfield Artist Series o Beavis & Butt-Head. Cada pieza pasa por la aprobación del licenciante —producto, fotografía, digital y eventos— antes de salir. Ver también Errante x Pablo del Cielo y ZY x Alone Files." }
     ]
   },
@@ -63,10 +71,10 @@ window.PROJECTS = [
     slug: "gestion-equipos", title: "Gestión de equipos", big: true,
     text: "Gestión de equipos. Lidero el equipo de Marketing de Sportex para cinco marcas —Everlast, Zoo York, NGX, Errante y Origin—. Mi trabajo es que personas, procesos y sistemas encajen: que cada uno sepa qué le toca, con quién lo hace y cómo se mide, para que el equipo dedique su energía a crear y vender, no a coordinarse.",
     blocks: [
-      { text: "Reorganización del equipo de Marketing (2026–2027)\n\nMi último proyecto de gestión: rediseñar el área para 2027 con una prioridad clara para el primer semestre, que toda la comunicación empuje la conversión en tiendas propias. Ocho personas y un solo dueño por relación, proyecto o entregable. Cada rol tiene misión, funciones, KPIs y límites explícitos, y los flujos clave —campañas por llegada, catálogo y foto ecom, brief semanal, trade marketing, redes y PR— quedaron documentados paso a paso, con responsable y resultado.\n\nLo construí como un documento interactivo con estructura, flujos, acuerdos con Retail, roadmap de IA, red de trabajo y carga por persona. La versión que muestro aquí está anonimizada: cada persona aparece por su rol.",
-        images: "01.jpg:1400x780 02.jpg:1400x780 03.jpg:1400x780 04.jpg:1400x780" },
-      { text: "Personas\n\nClaridad antes que control. Defino para cada rol qué es suyo, qué no lo es y cómo sabremos que lo hizo bien; con eso puedo dar autonomía real sin perder el hilo. Mido la carga de trabajo por frentes —no por horas— para ver a tiempo quién está sobrecargado y qué conviene delegar, empezando por mí. Ajusto los roles a las fortalezas de cada persona y armo reemplazos temporales cuando el equipo cambia, para que nada quede sin dueño." },
-      { text: "Procesos\n\nCada entregable recorre un flujo visible: quién parte, qué recibe, qué entrega y cuándo. El brief semanal sale los lunes a partir del insight de Retail; las campañas por llegada van del destacado al concepto, la producción y la bajada en redes y tiendas; y una reunión comercial semanal revisa POP, pantallas y resultados. Con las otras áreas trabajo con acuerdos explícitos de gobernanza: Marketing propone, Retail opera. Coordinar no es restringir." },
+      { text: "Reorganización del equipo de Marketing (2026–2027)\n\nMi último proyecto de gestión: rediseñar el área para 2027 con una prioridad clara para el primer semestre, que toda la comunicación empuje la conversión en tiendas propias. Ocho personas y un solo dueño por relación, proyecto o entregable. Una jefatura, dos apoyos operativos que reportan directo (catálogo y sesiones; community y operaciones), una dirección creativa transversal a cargo de concepto, cultura y PR, y tres pilares de producción: contenido y video, imagen, y piezas comerciales. Cada rol tiene misión, funciones, KPIs y límites explícitos, y los flujos clave —campañas por llegada, catálogo y foto ecom, brief semanal, trade marketing, redes y PR— quedaron documentados paso a paso, con responsable y resultado.\n\nLo construí como un documento interactivo con estructura, flujos, red de trabajo, carga por persona, roadmap de IA e interfaces con otras áreas. La versión que muestro aquí está anonimizada: cada persona aparece por su rol.",
+        images: "05.jpg:1398x780 06.jpg:1398x780 07.jpg:1398x780 10.jpg:1398x780 09.jpg:1398x780 08.jpg:1398x780" },
+      { text: "Personas\n\nClaridad antes que control. Defino para cada rol qué es suyo, qué no lo es y cómo sabremos que lo hizo bien: misión, funciones, KPIs y límites. Con eso puedo dar autonomía real sin perder el hilo, y cada persona sabe a quién reporta y con quién colabora. Ajusto los roles a las fortalezas de cada uno —quien crea en terreno no gestiona comunidad, quien publica no filma— para que nadie haga dos trabajos a medias y nada quede sin dueño. Y mido la carga de trabajo por frentes —no por horas— para ver a tiempo quién está sobrecargado y qué conviene delegar, empezando por mí." },
+      { text: "Procesos\n\nCada entregable recorre un flujo visible: quién parte, qué recibe, qué entrega y cuándo. El brief semanal sale los lunes a partir del insight de Retail; las campañas por llegada van del destacado al concepto, la producción con IA y la bajada en redes y tiendas; trade marketing va del insight de tienda a la acción medida, y PR de la lectura cultural a las alianzas. Con las otras áreas defino interfaces claras: qué entrega cada una y qué recibe de Marketing." },
       { text: "Sistemas\n\nLas herramientas sostienen el orden: Planner para el plan de marketing, los briefs semanales y PR; Basecamp para documentar procesos como el de catálogos; MKT Radar para decidir con datos de stock, venta y descuento; y un roadmap de experimentación con IA de 13 semanas con metas medibles —por ejemplo, reducir a la mitad el tiempo de edición por SKU— antes de escalar cualquier herramienta. Automatizo lo repetitivo para liberar tiempo creativo. Ver también Optimización de flujos." }
     ]
   },
@@ -107,4 +115,12 @@ window.PROJECTS = [
     text: "",
     images: "01.jpg:1630x2400 02.jpg:1630x2400 03.jpg:1630x2400 04.jpg:1697x2400 05.jpg:1697x2400 06.jpg:1697x2400 07.jpg:1697x2400"
   }
+];
+
+// Banda de marcas, licencias e instituciones (se muestra en Inicio).
+window.CLIENTS = [
+  ["Marcas", ["Zoo York", "Everlast", "Errante", "NGX", "Origin", "Absolut", "Ripley", "Grolsch", "Index", "Boykot"]],
+  ["Licencias", ["Iconix", "Paramount", "Nickelodeon", "MTV", "Comedy Central", "South Park", "Bob Esponja", "Garfield", "Hey Arnold!", "CatDog", "Angry Beavers", "Beavis and Butt-Head", "Jackass", "El Padrino", "Los Pitufos", "VIZ Media", "Naruto"]],
+  ["Artistas", ["Pablo Delcielo", "Alonefiles"]],
+  ["Instituciones", ["Gobierno de Chile", "Fundación Pablo Neruda", "Universidad Finis Terrae", "Galería Ooops", "Sportex"]]
 ];
