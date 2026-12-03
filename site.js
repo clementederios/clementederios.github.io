@@ -26,6 +26,7 @@
     [].forEach.call(menu.children, function (a) { a.classList.toggle('on', a.dataset.slug === p.slug); });
     document.title = p.title + ' — Clemente del Río';
     content.innerHTML = '';
+    content.className = p.home ? 'home' : '';
     if (p.text) {
       var t = document.createElement('div'); t.className = 'txt';
       p.text.split(/\n\n+/).forEach(function (para) { var e = document.createElement('p'); e.textContent = para; t.appendChild(e); });

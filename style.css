@@ -29,6 +29,8 @@ a:hover { text-decoration: underline; }
 #content { margin-left: var(--side); padding: 28px 28px 80px 10px; }
 #content .txt { max-width: 640px; margin: 0 0 26px; }
 #content .txt p { margin: 0 0 .8em; }
+#content.home .txt { max-width: 720px; font-size: 16px; line-height: 1.45; }
+@media (max-width: 760px) { #content.home .txt { font-size: 15px; } }
 
 .gal { display: flex; flex-wrap: wrap; gap: 10px; }
 .gal .it { height: var(--row); flex: 0 0 auto; cursor: zoom-in; }
