@@ -17,6 +17,11 @@ window.PROJECTS = [
     images: "01.jpg:1599x2400 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:2400x1600"
   },
   {
+    slug: "editorial-moda", title: "Editorial Moda",
+    text: "Editorial de moda, 2023–2026. Campañas y editoriales para Errante, Everlast, NGX, Pony y Zoo York: más de 320 sesiones de fotos y cerca de 9.600 imágenes en ocho temporadas, de invierno 2023 a verano 2026.\n\nCada campaña parte de un brief inicial y del plan de marketing que defino. Lidero equipos diversos —fotografía, estilismo, producción, casting y diseño— y superviso y apruebo cada sesión, desde la dirección de arte hasta la selección final para e-commerce, redes sociales y punto de venta. Incluye colaboraciones de licencia como MTV, El Padrino, Plankton y Bob Esponja.\n\nSelección de 15 imágenes.",
+    images: "01.jpg:2400x1632 02.jpg:2400x1600 03.jpg:2400x1600 04.jpg:2400x1599 05.jpg:2400x1600 06.jpg:2400x1600 07.jpg:1600x2400 08.jpg:2400x1600 09.jpg:2400x1600 10.jpg:1600x2400 11.jpg:2400x1600 12.jpg:2400x1605 13.jpg:1599x2400 14.jpg:2400x1599 15.jpg:1600x2400"
+  },
+  {
     slug: "zy-x-alone-files", title: "ZY x Alone Files",
     text: "Zoo York x Alone Files. Cápsula hecha a partir de stock muerto de Zoo York —prendas que no se vendieron y habrían quedado guardadas— intervenidas a mano por Alonefiles con pintura y aerógrafo, llevando el graffiti a la ropa en clave de upcycling.\n\nLanzamiento en mayo de 2022 con lookbook, landing en zooyork.cl, contenido para redes sociales y POP en tienda (pizarra Alonefiles en Mall Plaza Norte, agosto 2022).",
     images: "01.jpg:1920x1920 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:1599x2400 05.jpg:1599x2400 06.jpg:1599x2400 07.jpg:1599x2400 08.jpg:1599x2400 09.jpg:1599x2400 10.jpg:1599x2400 11.jpg:1599x2400 12.jpg:1599x2400 13.jpg:2388x1668 14.jpg:2388x1668 15.jpg:1281x2405 16.jpg:1583x2110"
@@ -45,6 +50,11 @@ window.PROJECTS = [
     slug: "grolschxfaxxi", title: "GrolschXfaxxi",
     text: "",
     images: "01.gif:640x360"
+  },
+  {
+    slug: "optimizacion", title: "Optimización de flujos", sep: true, big: true,
+    text: "Optimización de flujos de trabajo. Datos, automatización e inteligencia artificial para que los equipos de marketing y producto decidan con más precisión y tengan más tiempo para lo creativo.\n\nMKT Radar (2026). Reporte semanal que cruza stock, venta y descuentos de todas las marcas que manejo. Uso IA para procesar bases de datos que antes eran inmanejables y responder una sola pregunta: ¿dónde tenemos que empujar esta semana? Cada lunes a las 8:30 está en pantalla frente al equipo: comunicamos productos con profundidad real de stock, destacamos las ofertas que de verdad mueven venta y discutimos datos en vez de opiniones.\n\nAutomatización de catálogos (2024). Sistema Excel–InDesign que extrae y tabula la información del lineplan para diagramar automáticamente los catálogos de temporada, con exportación de los datos de producto por código. Lo diseñé y lo implementé, y capacité al equipo de diseño de Zoo York para producir con él el catálogo Invierno 2025.\n\nProcesos y plataformas digitales (2023–2026). Implementación de sistemas de gestión y plataformas digitales para marketing y producto: planificación de campañas y briefs semanales por marca en Planner, coordinación de desarrollo de producto con la oficina en China y automatización de procesos de contenido, que liberó tiempo para la creatividad en redes sociales.\n\nHerramientas de IA a medida (2026). Asistentes de IA para tareas recurrentes, como el registro de canjes en la planilla de presupuesto de marketing, y la migración y construcción de este portafolio.",
+    images: ""
   },
   {
     slug: "prensa", title: "Prensa",

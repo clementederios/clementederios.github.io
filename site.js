@@ -9,7 +9,7 @@
     if (p.hidden) return;
     var a = document.createElement('a');
     a.href = '#' + p.slug; a.textContent = p.title; a.dataset.slug = p.slug;
-    if (p.links) a.className = 'sep';
+    if (p.sep) a.className = 'sep';
     menu.appendChild(a);
   });
 
@@ -26,7 +26,7 @@
     [].forEach.call(menu.children, function (a) { a.classList.toggle('on', a.dataset.slug === p.slug); });
     document.title = p.title + ' — Clemente del Río';
     content.innerHTML = '';
-    content.className = p.home ? 'home' : '';
+    content.className = (p.home || p.big) ? 'home' : '';
     if (p.text) {
       var t = document.createElement('div'); t.className = 'txt';
       p.text.split(/\n\n+/).forEach(function (para) { var e = document.createElement('p'); e.textContent = para; t.appendChild(e); });
