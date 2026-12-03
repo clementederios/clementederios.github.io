@@ -13,8 +13,8 @@
     menu.appendChild(a);
   });
 
-  function parse(p) {
-    return (p.images || '').trim().split(/\s+/).filter(Boolean).map(function (s) {
+  function parse(p, list) {
+    return (list === undefined ? (p.images || '') : list).trim().split(/\s+/).filter(Boolean).map(function (s) {
       var m = s.split(':'), wh = m[1].split('x');
       return { src: 'img/' + p.slug + '/' + m[0], w: +wh[0], h: +wh[1], video: /\.(mp4|webm)$/i.test(m[0]) };
     });
@@ -27,11 +27,8 @@
     document.title = p.title + ' — Clemente del Río';
     content.innerHTML = '';
     content.className = (p.home || p.big) ? 'home' : '';
-    if (p.text) {
-      var t = document.createElement('div'); t.className = 'txt';
-      p.text.split(/\n\n+/).forEach(function (para) { var e = document.createElement('p'); e.textContent = para; t.appendChild(e); });
-      content.appendChild(t);
-    }
+    current = [];
+    if (p.text) content.appendChild(txt(p.text));
     if (p.links) {
       var ul = document.createElement('ul'); ul.className = 'press';
       p.links.forEach(function (l) {
@@ -51,8 +48,25 @@
       f.allow = 'autoplay; fullscreen; picture-in-picture'; f.allowFullscreen = true; f.loading = 'lazy';
       box.appendChild(f); wrap.appendChild(box); content.appendChild(wrap);
     });
-    var items = parse(p);
-    current = items.filter(function (x) { return !x.video; });
+    gal(p, parse(p));
+    (p.blocks || []).forEach(function (b) {
+      var sec = document.createElement('section'); sec.className = 'post';
+      content.appendChild(sec);
+      if (b.text) sec.appendChild(txt(b.text));
+      gal(p, parse(p, b.images || ''), sec);
+    });
+    window.scrollTo(0, 0);
+  }
+
+  function txt(s) {
+    var t = document.createElement('div'); t.className = 'txt';
+    s.split(/\n\n+/).forEach(function (para) { var e = document.createElement('p'); e.textContent = para; t.appendChild(e); });
+    return t;
+  }
+
+  function gal(p, items, parent) {
+    parent = parent || content;
+    items.forEach(function (x) { if (!x.video) current.push(x); });
     if (items.length) {
       var g = document.createElement('div'); g.className = 'gal';
       items.forEach(function (im, i) {
@@ -76,9 +90,8 @@
         }
         g.appendChild(d);
       });
-      content.appendChild(g);
+      parent.appendChild(g);
     }
-    window.scrollTo(0, 0);
   }
 
   function show() { lbImg.src = current[idx].src; lbCount.textContent = (idx + 1) + ' / ' + current.length; }

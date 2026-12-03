@@ -32,6 +32,9 @@ a:hover { text-decoration: underline; }
 #content.home .txt { max-width: 720px; font-size: 16px; line-height: 1.45; }
 @media (max-width: 760px) { #content.home .txt { font-size: 15px; } }
 
+.post { margin: 0 0 64px; }
+.post .txt { margin-bottom: 18px; }
+.post .txt p:first-child { font-weight: 700; }
 .gal { display: flex; flex-wrap: wrap; gap: 10px; }
 .gal .it { height: var(--row); flex: 0 0 auto; cursor: zoom-in; }
 .gal .it img, .gal .it video { height: 100%; width: auto; display: block; }
