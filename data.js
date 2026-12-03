@@ -8,8 +8,8 @@ window.PROJECTS = [
   },
   {
     slug: "zoo-york-30-years", title: "Zoo York 30 Years", home: true,
-    text: "30 YEARS ON THE STREETS. Campaña global 30 años de Zoo York. Project leader, campaña de marketing.",
-    images: "01.jpg:621x937 02.jpg:624x936 03.jpg:625x936 04.jpg:1402x937"
+    text: "30 YEARS ON THE STREETS. Campaña global por los 30 años de Zoo York (1993–2023). Project leader, campaña de marketing.\n\nZoo York nació en los bloques de Manhattan y es un referente de la cultura urbana: skate, graffiti y música. Para su aniversario, Sportex creó una campaña global para celebrar y potenciar la herencia de la marca en los países donde está presente. Como project leader coordiné el concepto creativo «30 años en las calles», el logo 30 años, el shooting global en Nueva York con derechos ilimitados y su despliegue en redes sociales, web, mailing, puntos de venta, merchandising, medios e influencers, junto con la apertura de la tienda Zoo York en Costanera Center.",
+    images: "01.jpg:1599x2400 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:2400x1600 05.jpg:2400x1599 06.jpg:1599x2400 07.jpg:1599x2400 08.jpg:2400x1599 09.jpg:1599x2400 10.jpg:1599x2400 11.jpg:1599x2400 12.jpg:1599x2400 13.jpg:2400x1599 14.jpg:1599x2400 15.jpg:1599x2400 16.jpg:1599x2400 17.jpg:1599x2400 18.jpg:2000x1124 19.jpg:2000x1124 20.jpg:2000x1124 21.jpg:2000x1124 22.jpg:2000x1124 23.jpg:2000x1124 24.jpg:2000x1124"
   },
   {
     slug: "errante-x-pablo-del-cielo", title: "Errante x Pablo del Cielo",
