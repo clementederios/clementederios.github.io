@@ -1,0 +1,72 @@
+(function () {
+  var P = window.PROJECTS;
+  var menu = document.getElementById('menu');
+  var content = document.getElementById('content');
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCount = lb.querySelector('.lb-count');
+  var current = [], idx = 0;
+
+  P.forEach(function (p) {
+    var a = document.createElement('a');
+    a.href = '#' + p.slug; a.textContent = p.title; a.dataset.slug = p.slug;
+    menu.appendChild(a);
+  });
+
+  function parse(p) {
+    return (p.images || '').trim().split(/\s+/).filter(Boolean).map(function (s) {
+      var m = s.split(':'), wh = m[1].split('x');
+      return { src: 'img/' + p.slug + '/' + m[0], w: +wh[0], h: +wh[1] };
+    });
+  }
+
+  function render() {
+    var slug = decodeURIComponent(location.hash.slice(1));
+    var p = P.filter(function (x) { return x.slug === slug; })[0] || P.filter(function (x) { return x.home; })[0] || P[0];
+    [].forEach.call(menu.children, function (a) { a.classList.toggle('on', a.dataset.slug === p.slug); });
+    document.title = p.title + ' — Clemente del Río';
+    content.innerHTML = '';
+    if (p.text) {
+      var t = document.createElement('div'); t.className = 'txt';
+      p.text.split(/\n\n+/).forEach(function (para) { var e = document.createElement('p'); e.textContent = para; t.appendChild(e); });
+      content.appendChild(t);
+    }
+    (p.videos || []).forEach(function (v) {
+      var r = v[1].split(':'), tall = +r[1] > +r[0];
+      var wrap = document.createElement('div'); wrap.className = 'vid' + (tall ? ' tall' : '');
+      var box = document.createElement('div'); box.className = 'box'; box.style.paddingTop = (100 * r[1] / r[0]) + '%';
+      var f = document.createElement('iframe');
+      f.src = 'https://player.vimeo.com/video/' + v[0] + '?dnt=1&title=0&byline=0&portrait=0';
+      f.allow = 'autoplay; fullscreen; picture-in-picture'; f.allowFullscreen = true; f.loading = 'lazy';
+      box.appendChild(f); wrap.appendChild(box); content.appendChild(wrap);
+    });
+    current = parse(p);
+    if (current.length) {
+      var g = document.createElement('div'); g.className = 'gal';
+      current.forEach(function (im, i) {
+        var d = document.createElement('div'); d.className = 'it';
+        var img = document.createElement('img');
+        img.src = im.src; img.width = im.w; img.height = im.h; img.loading = i < 6 ? 'eager' : 'lazy';
+        img.alt = p.title + ' ' + (i + 1); img.decoding = 'async';
+        d.appendChild(img); d.addEventListener('click', function () { open(i); });
+        g.appendChild(d);
+      });
+      content.appendChild(g);
+    }
+    window.scrollTo(0, 0);
+  }
+
+  function show() { lbImg.src = current[idx].src; lbCount.textContent = (idx + 1) + ' / ' + current.length; }
+  function open(i) { idx = i; show(); lb.hidden = false; }
+  function close() { lb.hidden = true; lbImg.removeAttribute('src'); }
+  function step(d) { idx = (idx + d + current.length) % current.length; show(); }
+  lb.querySelector('.lb-close').onclick = close;
+  lb.querySelector('.lb-prev').onclick = function (e) { e.stopPropagation(); step(-1); };
+  lb.querySelector('.lb-next').onclick = function (e) { e.stopPropagation(); step(1); };
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target === lbImg) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1);
+  });
+
+  window.addEventListener('hashchange', render);
+  render();
+})();
