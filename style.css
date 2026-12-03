@@ -18,6 +18,11 @@ a:hover { text-decoration: underline; }
 #side h1 a:hover { text-decoration: none; }
 #menu a { display: block; text-transform: uppercase; letter-spacing: .1em; font-size: 11px; line-height: 1.75; }
 #menu a.on { font-weight: 700; }
+#menu a.sep { margin-top: 14px; }
+.press { list-style: none; margin: 0; padding: 0; max-width: 640px; }
+.press li { margin: 0 0 14px; }
+.press li a { text-decoration: underline; }
+.press .meta { display: block; color: var(--mute); font-size: 11px; }
 #side .links { margin: 18px 0 0; text-transform: uppercase; letter-spacing: .1em; font-size: 10px; }
 #side .contact { margin: 22px 0 0; font-size: 10px; }
 

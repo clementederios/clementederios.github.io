@@ -6,8 +6,10 @@
   var current = [], idx = 0;
 
   P.forEach(function (p) {
+    if (p.hidden) return;
     var a = document.createElement('a');
     a.href = '#' + p.slug; a.textContent = p.title; a.dataset.slug = p.slug;
+    if (p.links) a.className = 'sep';
     menu.appendChild(a);
   });
 
@@ -28,6 +30,16 @@
       var t = document.createElement('div'); t.className = 'txt';
       p.text.split(/\n\n+/).forEach(function (para) { var e = document.createElement('p'); e.textContent = para; t.appendChild(e); });
       content.appendChild(t);
+    }
+    if (p.links) {
+      var ul = document.createElement('ul'); ul.className = 'press';
+      p.links.forEach(function (l) {
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = l[3]; a.target = '_blank'; a.rel = 'noopener'; a.textContent = l[0];
+        var m = document.createElement('span'); m.className = 'meta'; m.textContent = l[1] + ' — ' + l[2];
+        li.appendChild(a); li.appendChild(m); ul.appendChild(li);
+      });
+      content.appendChild(ul);
     }
     (p.videos || []).forEach(function (v) {
       var r = v[1].split(':'), tall = +r[1] > +r[0];
