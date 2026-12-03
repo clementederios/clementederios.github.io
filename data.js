@@ -7,24 +7,9 @@ window.PROJECTS = [
     images: ""
   },
   {
-    slug: "zoo-york-30-years", title: "Zoo York 30 Years",
-    text: "30 YEARS ON THE STREETS. Campaña global por los 30 años de Zoo York (1993–2023). Project leader, campaña de marketing.\n\nZoo York nació en los bloques de Manhattan y es un referente de la cultura urbana: skate, graffiti y música. Para su aniversario, Sportex creó una campaña global para celebrar y potenciar la herencia de la marca en los países donde está presente. Como project leader coordiné el concepto creativo «30 años en las calles», el logo 30 años, el shooting global en Nueva York con derechos ilimitados y su despliegue en redes sociales, web, mailing, puntos de venta, merchandising, medios e influencers, junto con la apertura de la tienda Zoo York en Costanera Center.",
-    images: "01.jpg:1599x2400 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:2400x1600"
-  },
-  {
     slug: "editorial-moda", title: "Editorial Moda",
     text: "Editorial de moda, 2023–2026. Campañas y editoriales para Errante, Everlast, NGX y Zoo York: más de 300 sesiones de fotos y más de 9.000 imágenes en ocho temporadas, de invierno 2023 a verano 2026.\n\nCada campaña parte de un brief inicial y del plan de marketing que defino. Lidero equipos diversos —fotografía, estilismo, producción, casting y diseño— y superviso y apruebo cada sesión, desde la dirección de arte hasta la selección final para e-commerce, redes sociales y punto de venta. Incluye colaboraciones de licencia como MTV, El Padrino, Plankton y Bob Esponja.\n\nSelección de 150 imágenes.",
     images: "01.jpg:2400x1632 02.jpg:2400x1600 03.jpg:2400x1600 04.jpg:2400x1599 05.jpg:2400x1600 06.jpg:2400x1600 07.jpg:1600x2400 08.jpg:2400x1600 09.jpg:2400x1600 10.jpg:1600x2400 11.jpg:2400x1600 12.jpg:2400x1605 13.jpg:1599x2400 14.jpg:1799x2400 15.jpg:1600x2400 16.jpg:2400x1605 17.jpg:2400x1632 18.jpg:2400x1632 23.jpg:2400x1600 24.jpg:2400x1600 25.jpg:1599x2400 26.jpg:1600x2400 27.jpg:2400x1600 28.jpg:1600x2400 29.jpg:2400x1600 30.jpg:1600x2400 34.jpg:1600x2400 35.jpg:1600x2400 36.jpg:1599x2400 37.jpg:2400x1600 38.jpg:1599x2400 39.jpg:1600x2400 40.jpg:1600x2400 41.jpg:1600x2400 42.jpg:1600x2400 43.jpg:1600x2400 46.jpg:2400x1600 47.jpg:1600x2400 49.jpg:1600x2400 50.jpg:1600x2400 51.jpg:1600x2400 52.jpg:1600x2400 53.jpg:1600x2400 54.jpg:1600x2400 55.jpg:1600x2400 56.jpg:1600x2400 57.jpg:1599x2400 59.jpg:1600x2400 61.jpg:1605x2400 62.jpg:1600x2400 63.jpg:2400x1605 64.jpg:2400x1600 65.jpg:2400x1632 66.jpg:2400x1600 67.jpg:1600x2400 68.jpg:1600x2400 69.jpg:1600x2400 70.jpg:2400x1600 71.jpg:1600x2400 72.jpg:2400x1600 73.jpg:2400x1599 74.jpg:1600x2400 75.jpg:1600x2400 76.jpg:2400x1600 77.jpg:1600x2400 78.jpg:1599x2400 79.jpg:1599x2400 80.jpg:1600x2400 81.jpg:1599x2400 82.jpg:1600x2400 83.jpg:1600x2400 84.jpg:1600x2400 85.jpg:1600x2400 86.jpg:1599x2400 87.jpg:1600x2400 88.jpg:1600x2400 89.jpg:1600x2400 90.jpg:1600x2400 91.jpg:1600x2400 92.jpg:1600x2400 93.jpg:1601x2400 94.jpg:2400x1600 95.jpg:1600x2400 96.jpg:2400x1600 97.jpg:1599x2400 98.jpg:1600x2400 99.jpg:2400x1600 100.jpg:1600x2400 101.jpg:1599x2400 102.jpg:1600x2400 103.jpg:1599x2400 104.jpg:1600x2400 105.jpg:1600x2400 106.jpg:1600x2400 107.jpg:1600x2400 108.jpg:1600x2400 109.jpg:1599x2400 110.jpg:1600x2400 111.jpg:1600x2400 112.jpg:1599x2400 113.jpg:2400x1599 114.jpg:1599x2400 115.jpg:1599x2400 116.jpg:2400x1600 117.jpg:1600x2400 118.jpg:1600x2400 119.jpg:2400x1600 120.jpg:1600x2400 121.jpg:1600x2400 122.jpg:2400x1600 123.jpg:2400x1600 124.jpg:2400x1600 125.jpg:1600x2400 126.jpg:2400x1600 127.jpg:1600x2400 128.jpg:1600x2400 129.jpg:2400x1600 130.jpg:2400x1600 131.jpg:1600x2400 132.jpg:1600x2400 133.jpg:1600x2400 134.jpg:1600x2400 135.jpg:2400x1600 136.jpg:1600x2400 137.jpg:2400x1600 138.jpg:1605x2400 139.jpg:2400x1599 140.jpg:2400x1600 141.jpg:1600x2400 142.jpg:1600x2400 143.jpg:1600x2400 144.jpg:2400x1600 145.jpg:1600x2400 146.jpg:1599x2400 147.jpg:1600x2400 148.jpg:1599x2400 149.jpg:1600x2400 150.jpg:1600x2400 151.jpg:1600x2400 152.jpg:1600x2400 153.jpg:1600x2400 154.jpg:1600x2400 155.jpg:1600x2400 156.jpg:1600x2400 157.jpg:2400x1599 158.jpg:1600x2400 159.jpg:1600x2400 160.jpg:1600x2400 161.jpg:1600x2400 162.jpg:1600x2400"
-  },
-  {
-    slug: "zy-x-alone-files", title: "ZY x Alone Files",
-    text: "Zoo York x Alone Files. Cápsula hecha a partir de stock muerto de Zoo York —prendas que no se vendieron y habrían quedado guardadas— intervenidas a mano por Alonefiles con pintura y aerógrafo, llevando el graffiti a la ropa en clave de upcycling.\n\nLanzamiento en mayo de 2022 con lookbook, landing en zooyork.cl, contenido para redes sociales y POP en tienda (pizarra Alonefiles en Mall Plaza Norte, agosto 2022).",
-    images: "01.jpg:1920x1920 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:1599x2400 05.jpg:1599x2400 06.jpg:1599x2400 07.jpg:1599x2400 08.jpg:1599x2400 09.jpg:1599x2400 10.jpg:1599x2400 11.jpg:1599x2400 12.jpg:1599x2400 13.jpg:2388x1668 14.jpg:2388x1668 15.jpg:1281x2405 16.jpg:1583x2110"
-  },
-  {
-    slug: "errante-x-pablo-del-cielo", title: "Errante x Pablo del Cielo",
-    text: "Garfield x Pablo del Cielo x Errante. Concepción y gestión de proyecto. Campaña de Marketing. Colección de Errante junto a Garfield (Nickelodeon) y el artista chileno Pablo Delcielo, conocido por sus colaboraciones con marcas como Gucci y Facebook. Coordiné los equipos de diseño de producto y marketing desde los primeros esbozos hasta la implementación en puntos de venta: campaña fotográfica, carruseles de producto, material POP, stickers y lanzamiento en tiendas y e-commerce. Reseña en Hypebeast Latam, agosto 2024.",
-    images: "01.jpg:1281x1920 02.jpg:1281x1920 03.jpg:1281x1920 04.jpg:1281x1920 05.jpg:817x601 06.jpg:1800x2400 07.jpg:2400x1800 08.jpg:2400x1200 09.jpg:1080x1080 10.jpg:1080x1080 11.jpg:1080x1080 12.jpg:1080x1080 13.jpg:1080x1080 14.jpg:1080x1080"
   },
   {
     slug: "cobranding", title: "Cobranding y Collabs",
@@ -48,7 +33,34 @@ window.PROJECTS = [
     ]
   },
   {
-    slug: "fun", title: "Absolut Fun x Derios",
+    slug: "zoo-york-30-years", title: "Zoo York 30 Years",
+    text: "30 YEARS ON THE STREETS. Campaña global por los 30 años de Zoo York (1993–2023). Project leader, campaña de marketing.\n\nZoo York nació en los bloques de Manhattan y es un referente de la cultura urbana: skate, graffiti y música. Para su aniversario, Sportex creó una campaña global para celebrar y potenciar la herencia de la marca en los países donde está presente. Como project leader coordiné el concepto creativo «30 años en las calles», el logo 30 años, el shooting global en Nueva York con derechos ilimitados y su despliegue en redes sociales, web, mailing, puntos de venta, merchandising, medios e influencers, junto con la apertura de la tienda Zoo York en Costanera Center.",
+    images: "01.jpg:1599x2400 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:2400x1600"
+  },
+  {
+    slug: "errante-x-pablo-del-cielo", title: "Errante x Pablo del Cielo",
+    text: "Garfield x Pablo del Cielo x Errante. Concepción y gestión de proyecto. Campaña de Marketing. Colección de Errante junto a Garfield (Nickelodeon) y el artista chileno Pablo Delcielo, conocido por sus colaboraciones con marcas como Gucci y Facebook. Coordiné los equipos de diseño de producto y marketing desde los primeros esbozos hasta la implementación en puntos de venta: campaña fotográfica, carruseles de producto, material POP, stickers y lanzamiento en tiendas y e-commerce. Reseña en Hypebeast Latam, agosto 2024.",
+    images: "01.jpg:1281x1920 02.jpg:1281x1920 03.jpg:1281x1920 04.jpg:1281x1920 05.jpg:817x601 06.jpg:1800x2400 07.jpg:2400x1800 08.jpg:2400x1200 09.jpg:1080x1080 10.jpg:1080x1080 11.jpg:1080x1080 12.jpg:1080x1080 13.jpg:1080x1080 14.jpg:1080x1080"
+  },
+  {
+    slug: "zy-x-alone-files", title: "ZY x Alone Files",
+    text: "Zoo York x Alone Files. Cápsula hecha a partir de stock muerto de Zoo York —prendas que no se vendieron y habrían quedado guardadas— intervenidas a mano por Alonefiles con pintura y aerógrafo, llevando el graffiti a la ropa en clave de upcycling.\n\nLanzamiento en mayo de 2022 con lookbook, landing en zooyork.cl, contenido para redes sociales y POP en tienda (pizarra Alonefiles en Mall Plaza Norte, agosto 2022).",
+    images: "01.jpg:1920x1920 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:1599x2400 05.jpg:1599x2400 06.jpg:1599x2400 07.jpg:1599x2400 08.jpg:1599x2400 09.jpg:1599x2400 10.jpg:1599x2400 11.jpg:1599x2400 12.jpg:1599x2400 13.jpg:2388x1668 14.jpg:2388x1668 15.jpg:1281x2405 16.jpg:1583x2110"
+  },
+  {
+    slug: "optimizacion", title: "Optimización de flujos", sep: true, big: true,
+    text: "Optimización de flujos de trabajo. Datos, automatización e inteligencia artificial para que los equipos de marketing y producto decidan con más precisión y tengan más tiempo para lo creativo.",
+    blocks: [
+      { text: "MKT Radar (2026)\n\nReporte semanal que cruza stock, venta y descuentos de todas las marcas que manejo. Uso IA para procesar bases de datos que antes eran inmanejables y responder una sola pregunta: ¿dónde tenemos que empujar esta semana? Cada lunes a las 8:30 está en pantalla frente al equipo: comunicamos productos con profundidad real de stock, destacamos las ofertas que de verdad mueven venta y discutimos datos en vez de opiniones.\n\nVista general, profundidad de stock y descuentos vs. venta.",
+        images: "01.jpg:800x1000 02.jpg:800x1000 03.jpg:800x1000" },
+      { text: "Automatización de catálogos (2024)\n\nSistema Excel–InDesign que extrae y tabula la información del lineplan para diagramar automáticamente los catálogos de temporada, con exportación de los datos de producto por código. Lo diseñé y lo implementé, y capacité al equipo de diseño de Zoo York para producir con él el catálogo Invierno 2025.\n\nPlanificación entrega el CSV de la temporada desde el line plan de la compañía —código, línea, estilo, curva, tela, técnica, composición, imagen y orden de página— y el sistema lo convierte en el catálogo diagramado. El flujo quedó documentado en Basecamp y se usa en todas las marcas: viñetas y fichas de producto, exportación a TXT, diagramación automática en InDesign, respaldo del original, publicación del PDF y entrega impresa a ventas. La gerencia comercial lo destacó como una mejora continua del equipo de producto con impacto positivo en el proceso de venta.\n\nCSV del primer corte del catálogo Zoo York Invierno 2025 y páginas del catálogo NGX Verano 2024 generado con él.",
+        images: "08.jpg:2167x520 05.jpg:1391x1800 06.jpg:1391x1800 07.jpg:1391x1800" },
+      { text: "Procesos y plataformas digitales (2023–2026)\n\nImplementación de sistemas de gestión y plataformas digitales para marketing y producto: planificación de campañas y briefs semanales por marca en Planner, coordinación de desarrollo de producto con la oficina en China y automatización de procesos de contenido, que liberó tiempo para la creatividad en redes sociales." },
+      { text: "Herramientas de IA a medida (2026)\n\nAsistentes de IA para tareas recurrentes, como el registro de canjes en la planilla de presupuesto de marketing, y la migración y construcción de este portafolio." }
+    ]
+  },
+  {
+    slug: "fun", title: "Absolut Fun x Derios", sep: true,
     text: "Absolut Fun x Derios (2012). Exposición de animaciones ilustradas en Galería Ooops, Barrio Italia, durante diciembre de 2012: cerca de diez proyecciones animadas en sala. Inaugurada con un evento presentado por Absolut Unique, que auspició el proyecto.",
     images: "01.gif:720x480 02.gif:500x333 03.gif:500x333 04.gif:500x333 05.jpg:1440x1440 06.jpg:1440x1440 07.jpg:1440x1439 08.jpg:1440x1439"
   },
@@ -68,19 +80,7 @@ window.PROJECTS = [
     images: "01.gif:640x360"
   },
   {
-    slug: "optimizacion", title: "Optimización de flujos", sep: true, big: true,
-    text: "Optimización de flujos de trabajo. Datos, automatización e inteligencia artificial para que los equipos de marketing y producto decidan con más precisión y tengan más tiempo para lo creativo.",
-    blocks: [
-      { text: "MKT Radar (2026)\n\nReporte semanal que cruza stock, venta y descuentos de todas las marcas que manejo. Uso IA para procesar bases de datos que antes eran inmanejables y responder una sola pregunta: ¿dónde tenemos que empujar esta semana? Cada lunes a las 8:30 está en pantalla frente al equipo: comunicamos productos con profundidad real de stock, destacamos las ofertas que de verdad mueven venta y discutimos datos en vez de opiniones.\n\nVista general, profundidad de stock y descuentos vs. venta.",
-        images: "01.jpg:800x1000 02.jpg:800x1000 03.jpg:800x1000" },
-      { text: "Automatización de catálogos (2024)\n\nSistema Excel–InDesign que extrae y tabula la información del lineplan para diagramar automáticamente los catálogos de temporada, con exportación de los datos de producto por código. Lo diseñé y lo implementé, y capacité al equipo de diseño de Zoo York para producir con él el catálogo Invierno 2025.\n\nPlanificación entrega el CSV de la temporada desde el line plan de la compañía —código, línea, estilo, curva, tela, técnica, composición, imagen y orden de página— y el sistema lo convierte en el catálogo diagramado. El flujo quedó documentado en Basecamp y se usa en todas las marcas: viñetas y fichas de producto, exportación a TXT, diagramación automática en InDesign, respaldo del original, publicación del PDF y entrega impresa a ventas. La gerencia comercial lo destacó como una mejora continua del equipo de producto con impacto positivo en el proceso de venta.\n\nCSV del primer corte del catálogo Zoo York Invierno 2025 y páginas del catálogo NGX Verano 2024 generado con él.",
-        images: "08.jpg:2167x520 05.jpg:1391x1800 06.jpg:1391x1800 07.jpg:1391x1800" },
-      { text: "Procesos y plataformas digitales (2023–2026)\n\nImplementación de sistemas de gestión y plataformas digitales para marketing y producto: planificación de campañas y briefs semanales por marca en Planner, coordinación de desarrollo de producto con la oficina en China y automatización de procesos de contenido, que liberó tiempo para la creatividad en redes sociales." },
-      { text: "Herramientas de IA a medida (2026)\n\nAsistentes de IA para tareas recurrentes, como el registro de canjes en la planilla de presupuesto de marketing, y la migración y construcción de este portafolio." }
-    ]
-  },
-  {
-    slug: "prensa", title: "Prensa",
+    slug: "prensa", title: "Prensa", sep: true,
     text: "Menciones y prensa.",
     links: [
       ["Zoo York Chile: a brand growth story", "Iconix International", "Agosto 2026", "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498411644243390464/"],
