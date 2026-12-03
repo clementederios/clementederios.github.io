@@ -60,6 +60,17 @@ window.PROJECTS = [
     ]
   },
   {
+    slug: "gestion-equipos", title: "Gestión de equipos", big: true,
+    text: "Gestión de equipos. Lidero el equipo de Marketing de Sportex para cinco marcas —Everlast, Zoo York, NGX, Errante y Origin—. Mi trabajo es que personas, procesos y sistemas encajen: que cada uno sepa qué le toca, con quién lo hace y cómo se mide, para que el equipo dedique su energía a crear y vender, no a coordinarse.",
+    blocks: [
+      { text: "Reorganización del equipo de Marketing (2026–2027)\n\nMi último proyecto de gestión: rediseñar el área para 2027 con una prioridad clara para el primer semestre, que toda la comunicación empuje la conversión en tiendas propias. Ocho personas y un solo dueño por relación, proyecto o entregable. Cada rol tiene misión, funciones, KPIs y límites explícitos, y los flujos clave —campañas por llegada, catálogo y foto ecom, brief semanal, trade marketing, redes y PR— quedaron documentados paso a paso, con responsable y resultado.\n\nLo construí como un documento interactivo con estructura, flujos, acuerdos con Retail, roadmap de IA, red de trabajo y carga por persona. La versión que muestro aquí está anonimizada: cada persona aparece por su rol.",
+        images: "01.jpg:1400x780 02.jpg:1400x780 03.jpg:1400x780 04.jpg:1400x780" },
+      { text: "Personas\n\nClaridad antes que control. Defino para cada rol qué es suyo, qué no lo es y cómo sabremos que lo hizo bien; con eso puedo dar autonomía real sin perder el hilo. Mido la carga de trabajo por frentes —no por horas— para ver a tiempo quién está sobrecargado y qué conviene delegar, empezando por mí. Ajusto los roles a las fortalezas de cada persona y armo reemplazos temporales cuando el equipo cambia, para que nada quede sin dueño." },
+      { text: "Procesos\n\nCada entregable recorre un flujo visible: quién parte, qué recibe, qué entrega y cuándo. El brief semanal sale los lunes a partir del insight de Retail; las campañas por llegada van del destacado al concepto, la producción y la bajada en redes y tiendas; y una reunión comercial semanal revisa POP, pantallas y resultados. Con las otras áreas trabajo con acuerdos explícitos de gobernanza: Marketing propone, Retail opera. Coordinar no es restringir." },
+      { text: "Sistemas\n\nLas herramientas sostienen el orden: Planner para el plan de marketing, los briefs semanales y PR; Basecamp para documentar procesos como el de catálogos; MKT Radar para decidir con datos de stock, venta y descuento; y un roadmap de experimentación con IA de 13 semanas con metas medibles —por ejemplo, reducir a la mitad el tiempo de edición por SKU— antes de escalar cualquier herramienta. Automatizo lo repetitivo para liberar tiempo creativo. Ver también Optimización de flujos." }
+    ]
+  },
+  {
     slug: "fun", title: "Absolut Fun x Derios", sep: true,
     text: "Absolut Fun x Derios (2012). Exposición de animaciones ilustradas en Galería Ooops, Barrio Italia, durante diciembre de 2012: cerca de diez proyecciones animadas en sala. Inaugurada con un evento presentado por Absolut Unique, que auspició el proyecto.",
     images: "01.gif:720x480 02.gif:500x333 03.gif:500x333 04.gif:500x333 05.jpg:1440x1440 06.jpg:1440x1440 07.jpg:1440x1439 08.jpg:1440x1439"
