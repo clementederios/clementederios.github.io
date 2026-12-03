@@ -51,7 +51,7 @@
     var v = el('div', 'view');
     v.innerHTML =
       '<section class="hero"><div class="hero-txt"><p class="kicker">Santiago de Chile · Disponible para proyectos</p>' +
-      '<h1>Diseño, marca y <em>sistemas</em> que hacen crecer el trabajo creativo.</h1>' +
+      '<h1>Diseño, marca y <em>sistemas</em> que potencian el performance comercial y el trabajo creativo.</h1>' +
       '<p class="lede">Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que las hacen posibles.</p>' +
       '<a class="btn" href="#/trabajo">Ver trabajo ↓</a></div><a class="hero-media" href="#/errante-x-pablo-del-cielo" aria-label="Ver proyecto destacado"></a></section>' +
       '<div class="stats" role="list">' +
@@ -63,7 +63,12 @@
       var items = []; window.CLIENTS.forEach(function (g) { g[1].forEach(function (n) { items.push(n); }); });
       items.sort(function (a, b) { return (b[1] ? 1 : 0) - (a[1] ? 1 : 0); });
       var track = items.map(function (n) {
-        if (n[1]) { var m = n[1].split(':'), wh = m[1].split('x'); return '<span class="lg"><img src="' + IMG + 'logos/' + m[0] + '" alt="" width="' + Math.round(+wh[0] * 52 / +wh[1]) + '" height="52" loading="lazy"></span>'; }
+        if (n[1]) {
+          // Equal optical weight: same area for every logo, so wide wordmarks render shorter.
+          var m = n[1].split(':'), wh = m[1].split('x'), ar = +wh[0] / +wh[1];
+          var h = Math.max(26, Math.min(64, Math.sqrt(7000 / ar))), w = Math.round(h * ar);
+          return '<span class="lg"><img src="' + IMG + 'logos/' + m[0] + '" alt="" width="' + w + '" height="' + Math.round(h) + '" style="height:' + Math.round(h) + 'px" loading="lazy"></span>';
+        }
         return '<span>' + esc(n[0]) + '</span>';
       }).join('');
       var mq = el('section', 'marquee', '<p class="mq-label">Marcas, licencias e instituciones con las que he trabajado</p><div class="mq" aria-hidden="true"><div class="mq-track">' + track + track + '</div></div>' +
