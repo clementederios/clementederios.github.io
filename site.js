@@ -14,7 +14,7 @@
   function parse(p) {
     return (p.images || '').trim().split(/\s+/).filter(Boolean).map(function (s) {
       var m = s.split(':'), wh = m[1].split('x');
-      return { src: 'img/' + p.slug + '/' + m[0], w: +wh[0], h: +wh[1] };
+      return { src: 'img/' + p.slug + '/' + m[0], w: +wh[0], h: +wh[1], video: /\.(mp4|webm)$/i.test(m[0]) };
     });
   }
 
@@ -38,15 +38,29 @@
       f.allow = 'autoplay; fullscreen; picture-in-picture'; f.allowFullscreen = true; f.loading = 'lazy';
       box.appendChild(f); wrap.appendChild(box); content.appendChild(wrap);
     });
-    current = parse(p);
-    if (current.length) {
+    var items = parse(p);
+    current = items.filter(function (x) { return !x.video; });
+    if (items.length) {
       var g = document.createElement('div'); g.className = 'gal';
-      current.forEach(function (im, i) {
-        var d = document.createElement('div'); d.className = 'it';
-        var img = document.createElement('img');
-        img.src = im.src; img.width = im.w; img.height = im.h; img.loading = i < 6 ? 'eager' : 'lazy';
-        img.alt = p.title + ' ' + (i + 1); img.decoding = 'async';
-        d.appendChild(img); d.addEventListener('click', function () { open(i); });
+      items.forEach(function (im, i) {
+        var d = document.createElement('div'); d.className = 'it' + (im.video ? ' clip' : '');
+        if (im.video) {
+          var v = document.createElement('video');
+          v.src = im.src; v.width = im.w; v.height = im.h; v.playsInline = true;
+          v.muted = true; v.loop = true; v.autoplay = true; v.preload = 'metadata';
+          v.setAttribute('muted', ''); v.title = 'Clic para activar / silenciar el sonido';
+          var s = document.createElement('span'); s.className = 'snd'; s.textContent = 'sonido';
+          d.addEventListener('click', function () { v.muted = !v.muted; s.textContent = v.muted ? 'sonido' : 'silenciar'; if (v.paused) v.play(); });
+          d.appendChild(v); d.appendChild(s);
+          if (window.IntersectionObserver) {
+            new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else v.pause(); }); }, { threshold: 0.25 }).observe(v);
+          }
+        } else {
+          var img = document.createElement('img'), li = current.indexOf(im);
+          img.src = im.src; img.width = im.w; img.height = im.h; img.loading = i < 6 ? 'eager' : 'lazy';
+          img.alt = p.title + ' ' + (i + 1); img.decoding = 'async';
+          d.appendChild(img); d.addEventListener('click', function () { open(li); });
+        }
         g.appendChild(d);
       });
       content.appendChild(g);
