@@ -3,7 +3,7 @@
 window.PROJECTS = [
   {
     slug: "inicio", title: "Inicio", home: true, hidden: true,
-    text: "Clemente del Río (DERIOS) es ilustrador, diseñador y gerente de marketing en Santiago de Chile. Formado en Bellas Artes con especialización en Ilustración en la Universidad Finis Terrae, cruza más de 17 años de diseño y estrategia de marca con su obra personal como ilustrador y animador.\n\nDesde 2019 lidera el marketing de marcas de deporte y estilo de vida en Sportex —Zoo York, Everlast, Errante y NGX—, hoy como Gerente de Marketing: campañas globales como Zoo York 30 Years, colaboraciones con artistas como Pablo Delcielo y Alonefiles, y su despliegue en tiendas, e-commerce y redes.\n\nComo freelance ha creado ilustración, animación y campañas para Absolut, Ripley, Grolsch, Index, el Gobierno de Chile, Boykot y la Fundación Pablo Neruda.",
+    text: "Soy Clemente del Río (DERIOS), ilustrador, diseñador y gerente de marketing en Santiago de Chile. Me formé en Bellas Artes con especialización en Ilustración en la Universidad Finis Terrae, y llevo más de 17 años cruzando el diseño y la estrategia de marca con mi obra personal como ilustrador y animador.\n\nDesde 2019 lidero el marketing de marcas de deporte y estilo de vida en Sportex —Zoo York, Everlast, Errante y NGX—, hoy como Gerente de Marketing: campañas globales como Zoo York 30 Years, colaboraciones con artistas como Pablo Delcielo y Alonefiles, y su despliegue en tiendas, e-commerce y redes.\n\nComo freelance he creado ilustración, animación y campañas para Absolut, Ripley, Grolsch, Index, el Gobierno de Chile, Boykot y la Fundación Pablo Neruda.",
     images: ""
   },
   {
