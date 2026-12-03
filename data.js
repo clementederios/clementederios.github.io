@@ -33,8 +33,8 @@ window.PROJECTS = [
   },
   {
     slug: "fun", title: "Absolut Fun x Derios",
-    text: "Absolut Fun x Derios. Serie de animaciones ilustradas de Derios, proyecto auspiciado por Absolut.",
-    images: "01.gif:720x480 02.gif:500x333 03.gif:500x333 04.gif:500x333"
+    text: "Absolut Fun x Derios (2012). Serie de animaciones ilustradas de Derios, presentada como instalación de proyecciones en sala. Proyecto auspiciado por Absolut.",
+    images: "01.gif:720x480 02.gif:500x333 03.gif:500x333 04.gif:500x333 05.jpg:1440x1440 06.jpg:1440x1440 07.jpg:1440x1439 08.jpg:1440x1439"
   },
   {
     slug: "ripley", title: "Ripley.cl",
