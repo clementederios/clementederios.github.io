@@ -51,8 +51,8 @@
     var v = el('div', 'view');
     v.innerHTML =
       '<section class="hero"><div class="hero-txt"><p class="kicker">Santiago de Chile · Disponible para proyectos</p>' +
-      '<h1>Diseño, marca y <em>sistemas</em> que potencian el performance comercial y el trabajo creativo.</h1>' +
-      '<p class="lede">Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que las hacen posibles.</p>' +
+      '<h1>Diseño, marca y <em>sistemas</em> que hacen crecer el trabajo creativo.</h1>' +
+      '<p class="lede">Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que potencian su performance comercial.</p>' +
       '<a class="btn" href="#/trabajo">Ver trabajo ↓</a></div><a class="hero-media" href="#/errante-x-pablo-del-cielo" aria-label="Ver proyecto destacado"></a></section>' +
       '<div class="stats" role="list">' +
       '<div role="listitem"><b data-count="17" data-suffix="+">17+</b><span>años de diseño y marca</span></div>' +
