@@ -33,7 +33,7 @@ window.PROJECTS = [
   },
   {
     slug: "fun", title: "Absolut Fun x Derios",
-    text: "Absolut Fun x Derios (2012). Serie de animaciones ilustradas de Derios, presentada como instalación de proyecciones en sala. Proyecto auspiciado por Absolut.",
+    text: "Absolut Fun x Derios (2012). Exposición de animaciones ilustradas en Galería Ooops, Barrio Italia, durante diciembre de 2012: cerca de diez proyecciones animadas en sala. Inaugurada con un evento presentado por Absolut Unique, que auspició el proyecto.",
     images: "01.gif:720x480 02.gif:500x333 03.gif:500x333 04.gif:500x333 05.jpg:1440x1440 06.jpg:1440x1440 07.jpg:1440x1439 08.jpg:1440x1439"
   },
   {
@@ -58,6 +58,7 @@ window.PROJECTS = [
       ["Zoo York Chile: a brand growth story", "Iconix International", "Agosto 2026", "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498411644243390464/"],
       ["Zoo York activates urban culture in Santiago, Chile", "Iconix International", "Diciembre 2025", "https://www.linkedin.com/feed/update/urn:li:ugcPost:7406702150573146113/"],
       ["Errante x Garfield x Pablo Delcielo", "Hypebeast Latinoamérica", "Agosto 2024", "https://www.instagram.com/p/C_J5aifOcA5/"],
+      ["Clemente del Río x Absolut Unique", "Pousta", "Diciembre 2012", "https://pousta.com/clemente-del-rio-x-absolut-unique/"],
       ["Cómo queremos vivir: una exposición colectiva de Ediciones Daga", "Artishock Revista", "Mayo 2011", "https://artishockrevista.com/2011/05/19/queremos-vivir-una-exposicion-colectiva-ediciones-daga/"],
       ["Benjamín Ossa y Clemente del Río", "Artishock Revista", "Marzo 2011", "https://artishockrevista.com/2011/03/27/benjamin-ossa-clemente-del-rio/"]
     ]
