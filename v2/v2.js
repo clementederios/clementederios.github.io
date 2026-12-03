@@ -58,10 +58,14 @@
       '<div role="listitem"><b data-count="9000" data-suffix="+">9.000+</b><span>imágenes de campaña</span></div>' +
       '<div role="listitem"><b data-count="4">4</b><span>marcas lideradas</span></div></div>';
     if (window.CLIENTS) {
-      var names = []; window.CLIENTS.forEach(function (g) { g[1].forEach(function (n) { names.push(n); }); });
-      var track = names.map(function (n) { return '<span>' + esc(n) + '</span>'; }).join('');
+      var items = []; window.CLIENTS.forEach(function (g) { g[1].forEach(function (n) { items.push(n); }); });
+      items.sort(function (a, b) { return (b[1] ? 1 : 0) - (a[1] ? 1 : 0); });
+      var track = items.map(function (n) {
+        if (n[1]) { var m = n[1].split(':'), wh = m[1].split('x'); return '<span class="lg"><img src="' + IMG + 'logos/' + m[0] + '" alt="" width="' + Math.round(+wh[0] * 52 / +wh[1]) + '" height="52" loading="lazy"></span>'; }
+        return '<span>' + esc(n[0]) + '</span>';
+      }).join('');
       var mq = el('section', 'marquee', '<p class="mq-label">Marcas, licencias e instituciones con las que he trabajado</p><div class="mq" aria-hidden="true"><div class="mq-track">' + track + track + '</div></div>' +
-        '<ul class="sr">' + window.CLIENTS.map(function (g) { return '<li>' + esc(g[0]) + ': ' + esc(g[1].join(', ')) + '</li>'; }).join('') + '</ul>');
+        '<ul class="sr">' + window.CLIENTS.map(function (g) { return '<li>' + esc(g[0]) + ': ' + esc(g[1].map(function (n) { return n[0]; }).join(', ')) + '</li>'; }).join('') + '</ul>');
       v.appendChild(mq);
     }
     var work = el('section', 'work'); work.id = 'trabajo';
