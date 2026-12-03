@@ -50,7 +50,7 @@
       '<section class="hero"><div class="hero-txt"><p class="kicker">Santiago de Chile · Disponible para proyectos</p>' +
       '<h1>Diseño, marca y <em>sistemas</em> que hacen crecer el trabajo creativo.</h1>' +
       '<p class="lede">Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que las hacen posibles.</p>' +
-      '<a class="btn" href="#/trabajo">Ver trabajo ↓</a></div><a class="hero-media" href="#/editorial-moda" aria-label="Ver proyecto destacado"></a></section>' +
+      '<a class="btn" href="#/trabajo">Ver trabajo ↓</a></div><a class="hero-media" href="#/errante-x-pablo-del-cielo" aria-label="Ver proyecto destacado"></a></section>' +
       '<div class="stats" role="list">' +
       '<div role="listitem"><b data-count="17" data-suffix="+">17+</b><span>años de diseño y marca</span></div>' +
       '<div role="listitem"><b data-count="300" data-suffix="+">300+</b><span>sesiones de fotos dirigidas</span></div>' +
@@ -96,7 +96,7 @@
     if (anchor) { var t = document.getElementById(anchor); if (t) setTimeout(function () { t.scrollIntoView({ behavior: 'smooth' }); }, 60); }
   }
   // Crossfading reel of highlights in the hero, each linking to its project.
-  var REEL = [['editorial-moda', '61.jpg'], ['cobranding', '01.jpg'], ['zoo-york-30-years', '01.jpg'], ['editorial-moda', '07.jpg'], ['errante-x-pablo-del-cielo', '01.jpg'], ['cobranding', '33.jpg'], ['zy-x-alone-files', '02.jpg'], ['editorial-moda', '100.jpg']];
+  var REEL = [['errante-x-pablo-del-cielo', '01.jpg'], ['zoo-york-30-years', '01.jpg'], ['zy-x-alone-files', '02.jpg'], ['errante-x-pablo-del-cielo', '02.jpg'], ['zoo-york-30-years', '02.jpg'], ['zy-x-alone-files', '05.jpg'], ['errante-x-pablo-del-cielo', '03.jpg'], ['zoo-york-30-years', '03.jpg'], ['zy-x-alone-files', '08.jpg']];
   var reelTimer;
   function heroReel(box) {
     if (!box) return; clearInterval(reelTimer);
