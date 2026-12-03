@@ -1,0 +1,249 @@
+(function () {
+  var P = window.PROJECTS, IMG = '../img/';
+  var main = document.getElementById('main');
+  var bySlug = {}; P.forEach(function (p) { bySlug[p.slug] = p; });
+
+  // Project metadata for the modern layout (category, year, role, brand).
+  var META = {
+    'zoo-york-30-years': { cat: 'marca', year: '2023', role: 'Project leader, campaña global', brand: 'Zoo York · Sportex', wide: true },
+    'editorial-moda': { cat: 'editorial', year: '2023–2026', role: 'Dirección creativa y aprobación', brand: 'Errante · Everlast · NGX · Zoo York', wide: true },
+    'zy-x-alone-files': { cat: 'collab', year: '2022', role: 'Concepto, lanzamiento y POP', brand: 'Zoo York × Alonefiles' },
+    'errante-x-pablo-del-cielo': { cat: 'collab', year: '2024', role: 'Concepción y gestión de proyecto', brand: 'Errante × Garfield × Pablo Delcielo' },
+    'cobranding': { cat: 'collab', year: '2023–2026', role: 'Briefs, licencias y aprobaciones', brand: 'Zoo York · Errante · Paramount · VIZ Media', wide: true },
+    'optimizacion': { cat: 'procesos', year: '2023–2026', role: 'Diseño de sistemas, datos e IA', brand: 'Sportex' },
+    'fun': { cat: 'ilustracion', year: '2012', role: 'Ilustración y animación', brand: 'Absolut Unique' },
+    'ripley': { cat: 'ilustracion', year: '—', role: 'Ilustración animada, campaña', brand: 'Ripley.cl' },
+    'index': { cat: 'ilustracion', year: '—', role: 'Animación', brand: 'Index' },
+    'grolschxfaxxi': { cat: 'ilustracion', year: '—', role: 'Animación', brand: 'Grolsch × Faxxi' },
+    'format': { cat: 'ilustracion', year: '—', role: 'Diseño e ilustración', brand: 'FORMAT' }
+  };
+  var CATS = [['all', 'Todo'], ['marca', 'Marca y campañas'], ['editorial', 'Editorial'], ['collab', 'Collabs'], ['procesos', 'Procesos y datos'], ['ilustracion', 'Ilustración y animación']];
+  var WORK = P.filter(function (p) { return !p.hidden && !p.links; });
+  var filter = 'all', lbList = [], lbIdx = 0;
+
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function parse(slug, list) {
+    return (list || '').trim().split(/\s+/).filter(Boolean).map(function (s) {
+      var m = s.split(':'), wh = m[1].split('x');
+      return { src: IMG + slug + '/' + m[0], w: +wh[0], h: +wh[1], video: /\.(mp4|webm)$/i.test(m[0]) };
+    });
+  }
+  function allImages(p) {
+    var a = parse(p.slug, p.images);
+    (p.blocks || []).forEach(function (b) { a = a.concat(parse(p.slug, b.images)); });
+    return a;
+  }
+  function cover(p) {
+    var a = allImages(p).filter(function (x) { return !x.video; });
+    if (!a.length) return null;
+    if ((META[p.slug] || {}).wide) { var l = a.filter(function (x) { return x.w > x.h * 1.15; })[0]; if (l) return l; }
+    return a[0];
+  }
+  function paras(text) { return text.split(/\n\n+/).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join(''); }
+
+  // ---------- Home ----------
+  function home(anchor) {
+    var bio = bySlug.inicio ? bySlug.inicio.text : '';
+    var v = el('div', 'view');
+    v.innerHTML =
+      '<section class="hero"><div class="hero-txt"><p class="kicker">Santiago de Chile · Disponible para proyectos</p>' +
+      '<h1>Diseño, marca y <em>sistemas</em> que hacen crecer el trabajo creativo.</h1>' +
+      '<p class="lede">Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que las hacen posibles.</p>' +
+      '<a class="btn" href="#/trabajo">Ver trabajo ↓</a></div><a class="hero-media" href="#/editorial-moda" aria-label="Ver proyecto destacado"></a></section>' +
+      '<div class="stats" role="list">' +
+      '<div role="listitem"><b data-count="17" data-suffix="+">17+</b><span>años de diseño y marca</span></div>' +
+      '<div role="listitem"><b data-count="300" data-suffix="+">300+</b><span>sesiones de fotos dirigidas</span></div>' +
+      '<div role="listitem"><b data-count="9000" data-suffix="+">9.000+</b><span>imágenes de campaña</span></div>' +
+      '<div role="listitem"><b data-count="4">4</b><span>marcas lideradas</span></div></div>';
+    var work = el('section', 'work'); work.id = 'trabajo';
+    var head = el('div', 'work-head', '<h2>Trabajo seleccionado</h2>');
+    var fl = el('div', 'filters'); fl.setAttribute('role', 'group'); fl.setAttribute('aria-label', 'Filtrar proyectos');
+    CATS.forEach(function (c) {
+      var n = c[0] === 'all' ? WORK.length : WORK.filter(function (p) { return (META[p.slug] || {}).cat === c[0]; }).length;
+      if (!n) return;
+      var b = el('button', '', esc(c[1]) + '<sup>' + n + '</sup>'); b.type = 'button'; b.dataset.f = c[0];
+      b.setAttribute('aria-pressed', c[0] === filter ? 'true' : 'false');
+      b.onclick = function () { filter = c[0]; [].forEach.call(fl.children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); applyFilter(grid); };
+      fl.appendChild(b);
+    });
+    head.appendChild(fl); work.appendChild(head);
+    var grid = el('div', 'grid');
+    WORK.forEach(function (p, i) {
+      var m = META[p.slug] || {}, c = cover(p);
+      var a = el('a', 'card' + (m.wide ? ' wide' : '')); a.href = '#/' + p.slug; a.dataset.cat = m.cat || '';
+      var ph = el('div', 'ph');
+      if (c) { var im = new Image(); im.src = c.src; im.alt = ''; im.loading = i < 4 ? 'eager' : 'lazy'; im.decoding = 'async'; ph.appendChild(im); }
+      else ph.appendChild(el('div', 'type', '')), ph.style.background = 'var(--accent)';
+      ph.appendChild(el('span', 'n', String(i + 1).padStart(2, '0')));
+      ph.appendChild(el('span', 'go', '→'));
+      a.appendChild(ph);
+      a.appendChild(el('h3', '', esc(p.title)));
+      a.appendChild(el('p', '', esc((CATS.filter(function (c) { return c[0] === m.cat; })[0] || ['', ''])[1] + (m.year && m.year !== '—' ? ' · ' + m.year : ''))));
+      grid.appendChild(a);
+    });
+    applyFilter(grid);
+    work.appendChild(grid); v.appendChild(work);
+
+    var about = el('section', 'about'); about.id = 'sobre';
+    about.innerHTML = '<h2>Sobre mí</h2><div class="body">' + paras(bio) +
+      '<ul class="skills"><li>Dirección creativa</li><li>Branding</li><li>Campañas 360</li><li>Dirección de arte</li><li>Licencias y collabs</li><li>Ilustración y animación</li><li>UX y procesos</li><li>Datos e IA aplicada</li></ul></div>';
+    v.appendChild(about);
+    v.appendChild(pressSection());
+    swap(v);
+    counters(v);
+    heroReel(v.querySelector('.hero-media'));
+    if (anchor) { var t = document.getElementById(anchor); if (t) setTimeout(function () { t.scrollIntoView({ behavior: 'smooth' }); }, 60); }
+  }
+  // Crossfading reel of highlights in the hero, each linking to its project.
+  var REEL = [['editorial-moda', '61.jpg'], ['cobranding', '01.jpg'], ['zoo-york-30-years', '01.jpg'], ['editorial-moda', '07.jpg'], ['errante-x-pablo-del-cielo', '01.jpg'], ['cobranding', '33.jpg'], ['zy-x-alone-files', '02.jpg'], ['editorial-moda', '100.jpg']];
+  var reelTimer;
+  function heroReel(box) {
+    if (!box) return; clearInterval(reelTimer);
+    var cap = el('span', 'cap'); var slides = [];
+    REEL.forEach(function (r, i) {
+      if (!bySlug[r[0]]) return;
+      var im = new Image(); im.src = IMG + r[0] + '/' + r[1]; im.alt = ''; im.decoding = 'async'; if (i > 1) im.loading = 'lazy';
+      im.dataset.slug = r[0]; box.appendChild(im); slides.push(im);
+    });
+    box.appendChild(cap);
+    var k = 0;
+    function show(n) { slides.forEach(function (s, j) { s.classList.toggle('on', j === n); }); var p = bySlug[slides[n].dataset.slug]; box.href = '#/' + p.slug; cap.textContent = p.title + ' →'; }
+    show(0);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    reelTimer = setInterval(function () { if (!document.body.contains(box)) return clearInterval(reelTimer); k = (k + 1) % slides.length; show(k); }, 3200);
+  }
+  function applyFilter(grid) {
+    [].forEach.call(grid.children, function (c) { c.classList.toggle('hide', filter !== 'all' && c.dataset.cat !== filter); });
+  }
+  function pressSection() {
+    var p = P.filter(function (x) { return x.links; })[0]; var s = el('section', 'press'); s.id = 'prensa';
+    if (!p) return s;
+    s.innerHTML = '<h2>Prensa y menciones</h2><ol>' + p.links.map(function (l) {
+      return '<li><a href="' + esc(l[3]) + '" target="_blank" rel="noopener"><span class="t">' + esc(l[0]) + '</span><span class="s">' + esc(l[1]) + '</span><span class="d">' + esc(l[2]) + '</span></a></li>';
+    }).join('') + '</ol>';
+    return s;
+  }
+  function counters(root) {
+    var nums = root.querySelectorAll('[data-count]');
+    if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return; io.unobserve(e.target);
+        var b = e.target, end = +b.dataset.count, suf = b.dataset.suffix || '', t0 = performance.now();
+        (function f(t) { var k = Math.min(1, (t - t0) / 1200), v = Math.round(end * (1 - Math.pow(1 - k, 3)));
+          b.textContent = v.toLocaleString('es-CL') + suf; if (k < 1) requestAnimationFrame(f); })(t0);
+      });
+    }, { threshold: .6 });
+    [].forEach.call(nums, function (n) { io.observe(n); });
+  }
+
+  // ---------- Project ----------
+  function project(p) {
+    var m = META[p.slug] || {}, v = el('div', 'view');
+    lbList = [];
+    var head = el('section', 'proj-head', '<a class="back" href="#/">← Todo el trabajo</a><h1>' + esc(p.title) + '</h1>');
+    v.appendChild(head);
+    var cat = (CATS.filter(function (c) { return c[0] === m.cat; })[0] || ['', ''])[1];
+    var meta = el('dl', 'meta');
+    [['Año', m.year], ['Rol', m.role], ['Marca / cliente', m.brand], ['Disciplina', cat]].forEach(function (r) {
+      if (r[1] && r[1] !== '—') meta.appendChild(el('div', '', '<dt>' + r[0] + '</dt><dd>' + esc(r[1]) + '</dd>'));
+    });
+    if (meta.children.length) v.appendChild(meta);
+    if (p.text) { var intro = el('section', 'intro', '<div></div><div class="lead">' + paras(p.text) + '</div>'); v.appendChild(intro); }
+    if (p.videos) {
+      var vids = el('div', 'vids');
+      p.videos.forEach(function (x) {
+        var r = x[1].split(':'), tall = +r[1] > +r[0];
+        var w = el('div', 'v' + (tall ? '' : ' h'));
+        w.innerHTML = '<iframe src="https://player.vimeo.com/video/' + x[0] + '?dnt=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Video ' + esc(p.title) + '"></iframe>';
+        vids.appendChild(w);
+      });
+      v.appendChild(vids);
+    }
+    var imgs = parse(p.slug, p.images);
+    if (imgs.length) { var gw = el('div', 'gallery-wrap'); gw.appendChild(gallery(imgs, p.title)); v.appendChild(gw); }
+    (p.blocks || []).forEach(function (b, i) {
+      var parts = b.text.split(/\n\n+/), title = parts.shift();
+      var bl = el('section', 'block');
+      bl.innerHTML = '<div class="label"><span class="idx">' + String(i + 1).padStart(2, '0') + '</span><h2>' + esc(title) + '</h2></div>';
+      var right = el('div', 'copy', parts.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join(''));
+      var bi = parse(p.slug, b.images); if (bi.length) right.appendChild(gallery(bi, title));
+      bl.appendChild(right); v.appendChild(bl);
+    });
+    var idx = WORK.indexOf(p), nx = WORK[(idx + 1) % WORK.length];
+    if (idx > -1) v.appendChild(el('a', 'next', '<span>Siguiente proyecto</span><b>' + esc(nx.title) + ' →</b>')).href = '#/' + nx.slug;
+    swap(v);
+    document.title = p.title + ' — Clemente del Río';
+  }
+  function gallery(items, title) {
+    var g = el('div', 'gallery');
+    items.forEach(function (im) {
+      var d = el('div', 'it' + (im.video ? ' clip' : ''));
+      d.style.aspectRatio = im.w + ' / ' + im.h;
+      if (im.video) {
+        var vd = document.createElement('video'); vd.src = im.src; vd.muted = true; vd.loop = true; vd.autoplay = true; vd.playsInline = true; vd.setAttribute('muted', '');
+        vd.onloadeddata = function () { d.classList.add('ok'); };
+        var s = el('span', 'snd', 'sonido');
+        d.onclick = function () { vd.muted = !vd.muted; s.textContent = vd.muted ? 'sonido' : 'silenciar'; };
+        d.appendChild(vd); d.appendChild(s);
+      } else {
+        var li = lbList.push(im) - 1;
+        var img = new Image(); img.alt = title + ' — imagen ' + (li + 1); img.loading = 'lazy'; img.decoding = 'async'; img.width = im.w; img.height = im.h;
+        img.onload = function () { d.classList.add('ok'); }; img.src = im.src;
+        d.tabIndex = 0; d.setAttribute('role', 'button'); d.setAttribute('aria-label', 'Ampliar ' + img.alt);
+        d.onclick = function () { openLb(li); };
+        d.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(li); } };
+        d.appendChild(img);
+      }
+      g.appendChild(d);
+    });
+    return g;
+  }
+
+  // ---------- Router ----------
+  function swap(v) { main.innerHTML = ''; main.appendChild(v); }
+  function route() {
+    var h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+    document.querySelectorAll('nav [data-nav]').forEach(function (a) { a.classList.toggle('on', a.dataset.nav === (h === 'sobre' || h === 'prensa' ? h : (h ? '' : 'work'))); });
+    closeLb();
+    if (bySlug[h] && !bySlug[h].hidden && !bySlug[h].links) { project(bySlug[h]); window.scrollTo(0, 0); }
+    else { document.title = 'Clemente del Río — Diseño, marca y procesos'; home(h === 'sobre' || h === 'prensa' || h === 'trabajo' ? h : null); if (!h) window.scrollTo(0, 0); }
+    main.focus({ preventScroll: true });
+  }
+  window.addEventListener('hashchange', route);
+
+  // ---------- Lightbox ----------
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCount = lb.querySelector('.lb-count'), lastFocus;
+  function show() { var it = lbList[lbIdx]; lbImg.src = it.src; lbImg.alt = ''; lbCount.textContent = (lbIdx + 1) + ' / ' + lbList.length; }
+  function openLb(i) { lastFocus = document.activeElement; lbIdx = i; show(); lb.hidden = false; document.body.style.overflow = 'hidden'; lb.querySelector('.lb-close').focus(); }
+  function closeLb() { if (lb.hidden) return; lb.hidden = true; lbImg.removeAttribute('src'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+  function step(d) { lbIdx = (lbIdx + d + lbList.length) % lbList.length; show(); }
+  lb.querySelector('.lb-close').onclick = closeLb;
+  lb.querySelector('.lb-prev').onclick = function () { step(-1); };
+  lb.querySelector('.lb-next').onclick = function () { step(1); };
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target.tagName === 'FIGURE') closeLb(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLb(); else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1);
+  });
+  var tx = null;
+  lb.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) { if (tx == null) return; var dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); tx = null; });
+
+  // ---------- Chrome: header, progress, theme ----------
+  var hdr = document.getElementById('top'), bar = document.getElementById('progress');
+  window.addEventListener('scroll', function () {
+    hdr.classList.toggle('scrolled', scrollY > 8);
+    var max = document.documentElement.scrollHeight - innerHeight; bar.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + '%';
+  }, { passive: true });
+  var root = document.documentElement, saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved) root.dataset.theme = saved;
+  document.getElementById('theme').onclick = function () {
+    var t = root.dataset.theme === 'dark' ? 'light' : 'dark'; root.dataset.theme = t;
+    try { localStorage.setItem('theme', t); } catch (e) {}
+  };
+
+  route();
+})();
