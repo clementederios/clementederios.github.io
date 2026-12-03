@@ -38,9 +38,10 @@
         var names = [];
         g[1].forEach(function (it) {
           if (it[1]) {
-            var m = it[1].split(':'), wh = m[1].split('x');
+            var m = it[1].split(':'), wh = m[1].split('x'), ar = +wh[0] / +wh[1];
+            var h = Math.round(Math.max(16, Math.min(40, Math.sqrt(2600 / ar))));
             var im = document.createElement('img'); im.src = 'img/logos/' + m[0]; im.alt = it[0]; im.title = it[0];
-            im.width = Math.round(+wh[0] * 32 / +wh[1]); im.height = 32; im.loading = 'lazy';
+            im.width = Math.round(h * ar); im.height = h; im.style.height = h + 'px'; im.loading = 'lazy';
             logos.appendChild(im);
           } else names.push(it[0]);
         });
