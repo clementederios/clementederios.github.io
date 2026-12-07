@@ -3,28 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clemente del Río</title>
-<meta name="description" content="Clemente del Río (DERIOS) — ilustrador, diseñador y gerente de marketing en Santiago de Chile.">
-<link rel="stylesheet" href="style.css?v=27">
+<title>Clemente del Río — Diseño, marca y procesos</title>
+<meta name="description" content="Clemente del Río (DERIOS): ilustrador, diseñador y gerente de marketing en Santiago de Chile. Campañas, editoriales de moda, collabs y optimización de flujos con datos e IA.">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="stylesheet" href="v2/v2.css?v=9">
 </head>
 <body>
-<aside id="side">
-  <h1><a href="#inicio">Clemente<br>del Río</a></h1>
-  <nav id="menu"></nav>
-  <p class="links"><a href="https://www.instagram.com/derios_one/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/in/clemente-del-r%C3%ADo-briones-042931230/" target="_blank" rel="noopener">LinkedIn</a> · <a id="cvlink" href="cv/Clemente-del-Rio-CV-es.pdf" target="_blank" rel="noopener">CV</a></p>
-  <p class="contact"><span data-i18n="hello">Hola!</span><br><a href="mailto:clementedelrio4@gmail.com">clementedelrio4@gmail.com</a></p>
-  <p class="lang" id="lang"><a href="?lang=es" data-l="es">ES</a> / <a href="?lang=en" data-l="en">EN</a></p>
-</aside>
-<main id="content"></main>
-<div id="lb" hidden>
-  <button class="lb-close" aria-label="Cerrar">×</button>
-  <button class="lb-prev" aria-label="Anterior">‹</button>
-  <img alt="">
-  <button class="lb-next" aria-label="Siguiente">›</button>
-  <span class="lb-count"></span>
+<a class="skip" href="#main" data-en="Skip to content">Saltar al contenido</a>
+<div id="progress" aria-hidden="true"></div>
+<header id="top">
+  <a class="brand" href="#/" aria-label="Inicio">Clemente del Río<span>DERIOS</span></a>
+  <nav aria-label="Principal">
+    <a href="#/" data-nav="work" data-en="Work">Trabajo</a>
+    <a href="#/sobre" data-nav="sobre" data-en="About">Sobre mí</a>
+    <a href="#/prensa" data-nav="prensa" data-en="Press">Prensa</a>
+    <a href="mailto:clementedelrio4@gmail.com" class="cta" data-en="Contact">Contacto</a>
+    <button id="lang" type="button" class="lang" aria-label="Cambiar idioma / Change language"><span data-l="es">ES</span><span data-l="en">EN</span></button>
+    <button id="theme" type="button" aria-label="Cambiar tema claro u oscuro"><span></span></button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer>
+  <div>
+    <p class="big" data-en="Shall we work together?">¿Trabajamos juntos?</p>
+    <a class="mail" href="mailto:clementedelrio4@gmail.com">clementedelrio4@gmail.com</a>
+  </div>
+  <ul>
+    <li><a href="https://www.linkedin.com/in/clemente-del-r%C3%ADo-briones-042931230/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a id="cvlink" href="cv/Clemente-del-Rio-CV-es.pdf" target="_blank" rel="noopener" data-en="Resume (PDF)">CV (PDF)</a></li>
+    <li><a href="index/" data-en="Index version">Versión índice</a></li>
+  </ul>
+  <p class="small">© Clemente del Río · Santiago de Chile</p>
+</footer>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Visor de imágenes">
+  <button class="lb-close" type="button" aria-label="Cerrar" data-en="Close">Cerrar</button>
+  <button class="lb-prev" type="button" aria-label="Anterior">←</button>
+  <figure><img alt=""><figcaption class="lb-count"></figcaption></figure>
+  <button class="lb-next" type="button" aria-label="Siguiente">→</button>
 </div>
-<script src="data.js?v=27"></script>
-<script src="data.en.js?v=2"></script>
-<script src="site.js?v=27"></script>
+<script>window.IMG_BASE = 'img/'; window.ROOT_BASE = '';</script>
+<script src="data.js?v=29"></script>
+<script src="data.en.js?v=4"></script>
+<script src="v2/v2.js?v=15"></script>
 </body>
 </html>

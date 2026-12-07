@@ -11,7 +11,7 @@
     a.addEventListener('click', function (e) { e.preventDefault(); try { localStorage.setItem('lang', a.dataset.l); } catch (x) {} location.href = location.pathname + location.hash; });
   });
   if (EN) {
-    var hi = document.querySelector('[data-i18n="hello"]'); if (hi) hi.textContent = 'Hi!'; var cv = document.getElementById('cvlink'); if (cv) cv.href = 'cv/Clemente-del-Rio-CV-en.pdf';
+    var hi = document.querySelector('[data-i18n="hello"]'); if (hi) hi.textContent = 'Hi!'; var cv = document.getElementById('cvlink'); if (cv) cv.href = (window.ROOT_BASE || '') + 'cv/Clemente-del-Rio-CV-en.pdf';
     document.querySelector('meta[name="description"]').content = 'Clemente del Río (DERIOS) — illustrator, designer and marketing manager based in Santiago, Chile.';
   }
 
@@ -26,7 +26,7 @@
   function parse(p, list) {
     return (list === undefined ? (p.images || '') : list).trim().split(/\s+/).filter(Boolean).map(function (s) {
       var m = s.split(':'), wh = m[1].split('x');
-      return { src: 'img/' + p.slug + '/' + m[0], w: +wh[0], h: +wh[1], video: /\.(mp4|webm)$/i.test(m[0]) };
+      return { src: (window.IMG_BASE || 'img/') + p.slug + '/' + m[0], w: +wh[0], h: +wh[1], video: /\.(mp4|webm)$/i.test(m[0]) };
     });
   }
 
@@ -50,7 +50,7 @@
           if (it[1]) {
             var m = it[1].split(':'), wh = m[1].split('x'), ar = +wh[0] / +wh[1];
             var h = Math.round(Math.max(16, Math.min(40, Math.sqrt(2600 / ar))));
-            var im = document.createElement('img'); im.src = 'img/logos/' + m[0]; im.alt = it[0]; im.title = it[0];
+            var im = document.createElement('img'); im.src = (window.IMG_BASE || 'img/') + 'logos/' + m[0]; im.alt = it[0]; im.title = it[0];
             im.width = Math.round(h * ar); im.height = h; im.style.height = h + 'px'; im.loading = 'lazy';
             logos.appendChild(im);
           } else names.push(it[0]);
@@ -92,7 +92,15 @@
 
   function txt(s) {
     var t = document.createElement('div'); t.className = 'txt';
-    s.split(/\n\n+/).forEach(function (para) { var e = document.createElement('p'); e.textContent = para; t.appendChild(e); });
+    s.split(/\n\n+/).forEach(function (para) {
+      var lines = para.split('\n'), items = lines.filter(function (l) { return /^• /.test(l); });
+      if (items.length) {
+        lines.forEach(function (l) { if (!/^• /.test(l)) { var e = document.createElement('p'); e.textContent = l; t.appendChild(e); } });
+        var ul = document.createElement('ul');
+        items.forEach(function (l) { var li = document.createElement('li'); li.textContent = l.slice(2); ul.appendChild(li); });
+        t.appendChild(ul);
+      } else { var e = document.createElement('p'); e.textContent = para; t.appendChild(e); }
+    });
     return t;
   }
 
