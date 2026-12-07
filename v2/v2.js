@@ -19,7 +19,19 @@
     'grolschxfaxxi': { cat: 'ilustracion', year: '—', role: 'Animación', brand: 'Grolsch × Faxxi' },
     'format': { cat: 'ilustracion', year: '—', role: 'Diseño e ilustración', brand: 'FORMAT' }
   };
-  var CATS = [['all', 'Todo'], ['marca', 'Marca y campañas'], ['editorial', 'Editorial'], ['collab', 'Collabs'], ['procesos', 'Equipos y procesos'], ['ilustracion', 'Ilustración y animación']];
+  var EN = window.LANG === 'en';
+  function T(es, en) { return EN ? en : es; }
+  var ROLE_EN = {
+    'zoo-york-30-years': 'Project leader, global campaign', 'editorial-moda': 'Creative direction and approval', 'zy-x-alone-files': 'Concept, launch and POP',
+    'errante-x-pablo-del-cielo': 'Concept and project management', 'cobranding': 'Briefs, licensing and approvals', 'tactica-comercial': 'Weekly brief of commercial actions',
+    'optimizacion': 'Systems design, data and AI', 'gestion-equipos': 'Head of the Marketing department', 'fun': 'Illustration and animation', 'ripley': 'Animated illustration, campaign',
+    'index': 'Animation', 'grolschxfaxxi': 'Animation', 'format': 'Design and illustration'
+  };
+  if (EN) Object.keys(ROLE_EN).forEach(function (k) { if (META[k]) META[k].role = ROLE_EN[k]; });
+  if (EN) { META['cobranding'].brand = 'Zoo York · Errante · NGX · Paramount · VIZ Media · The Smurfs'; META['gestion-equipos'].brand = 'Sportex · 5 brands'; }
+  var CATS = EN
+    ? [['all', 'All'], ['marca', 'Brand & campaigns'], ['editorial', 'Editorial'], ['collab', 'Collabs'], ['procesos', 'Teams & processes'], ['ilustracion', 'Illustration & animation']]
+    : [['all', 'Todo'], ['marca', 'Marca y campañas'], ['editorial', 'Editorial'], ['collab', 'Collabs'], ['procesos', 'Equipos y procesos'], ['ilustracion', 'Ilustración y animación']];
   var WORK = P.filter(function (p) { return !p.hidden && !p.links; });
   var filter = 'all', lbList = [], lbIdx = 0;
 
@@ -51,15 +63,16 @@
     var bio = bySlug.inicio ? bySlug.inicio.text : '';
     var v = el('div', 'view');
     v.innerHTML =
-      '<section class="hero"><div class="hero-txt"><p class="kicker">Santiago de Chile · Disponible para proyectos</p>' +
-      '<h1>Diseño, marca y <em>sistemas</em> que hacen crecer el trabajo creativo.</h1>' +
-      '<p class="lede">Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que potencian su performance comercial. Mi trabajo es data-based: decido a partir de insights comerciales que reviso de forma regular y continua, en estrecha relación con los canales de venta.</p>' +
-      '<a class="btn" href="#/trabajo">Ver trabajo ↓</a></div><a class="hero-media" href="#/errante-x-pablo-del-cielo" aria-label="Ver proyecto destacado"></a></section>' +
+      '<section class="hero"><div class="hero-txt"><p class="kicker">' + T('Santiago de Chile · Disponible para proyectos', 'Santiago, Chile · Open to projects') + '</p>' +
+      T('<h1>Diseño, marca y <em>sistemas</em> que hacen crecer el trabajo creativo.</h1>', '<h1>Design, brand and <em>systems</em> that grow creative work.</h1>') +
+      '<p class="lede">' + T('Ilustrador, diseñador y Gerente de Marketing. Dirijo campañas, editoriales y collabs para Zoo York, Everlast, Errante y NGX, y diseño los flujos, datos y herramientas de IA que potencian su performance comercial. Mi trabajo es data-based: decido a partir de insights comerciales que reviso de forma regular y continua, en estrecha relación con los canales de venta.',
+        'Illustrator, designer and Marketing Manager. I lead campaigns, editorials and collabs for Zoo York, Everlast, Errante and NGX, and design the workflows, data and AI tools that boost their commercial performance. My work is data-based: I decide from commercial insights I review regularly and continuously, in close relationship with the sales channels.') + '</p>' +
+      '<a class="btn" href="#/trabajo">' + T('Ver trabajo ↓', 'See work ↓') + '</a></div><a class="hero-media" href="#/errante-x-pablo-del-cielo" aria-label="' + T('Ver proyecto destacado', 'See featured project') + '"></a></section>' +
       '<div class="stats" role="list">' +
-      '<div role="listitem"><b data-count="17" data-suffix="+">17+</b><span>años de diseño y marca</span></div>' +
-      '<div role="listitem"><b data-count="300" data-suffix="+">300+</b><span>sesiones de fotos dirigidas</span></div>' +
-      '<div role="listitem"><b data-count="9000" data-suffix="+">9.000+</b><span>imágenes de campaña</span></div>' +
-      '<div role="listitem"><b data-count="4">4</b><span>marcas lideradas</span></div></div>';
+      '<div role="listitem"><b data-count="17" data-suffix="+">17+</b><span>' + T('años de diseño y marca', 'years in design and brand') + '</span></div>' +
+      '<div role="listitem"><b data-count="300" data-suffix="+">300+</b><span>' + T('sesiones de fotos dirigidas', 'photo shoots directed') + '</span></div>' +
+      '<div role="listitem"><b data-count="9000" data-suffix="+">' + T('9.000+', '9,000+') + '</b><span>' + T('imágenes de campaña', 'campaign images') + '</span></div>' +
+      '<div role="listitem"><b data-count="4">4</b><span>' + T('marcas lideradas', 'brands led') + '</span></div></div>';
     if (window.CLIENTS) {
       var items = []; window.CLIENTS.forEach(function (g) { g[1].forEach(function (n) { items.push(n); }); });
       items.sort(function (a, b) { return (b[1] ? 1 : 0) - (a[1] ? 1 : 0); });
@@ -72,13 +85,13 @@
         }
         return '<span>' + esc(n[0]) + '</span>';
       }).join('');
-      var mq = el('section', 'marquee', '<p class="mq-label">Marcas, licencias e instituciones con las que he trabajado</p><div class="mq" aria-hidden="true"><div class="mq-track">' + track + track + '</div></div>' +
+      var mq = el('section', 'marquee', '<p class="mq-label">' + T('Marcas, licencias e instituciones con las que he trabajado', 'Brands, licenses and institutions I have worked with') + '</p><div class="mq" aria-hidden="true"><div class="mq-track">' + track + track + '</div></div>' +
         '<ul class="sr">' + window.CLIENTS.map(function (g) { return '<li>' + esc(g[0]) + ': ' + esc(g[1].map(function (n) { return n[0]; }).join(', ')) + '</li>'; }).join('') + '</ul>');
       v.appendChild(mq);
     }
     var work = el('section', 'work'); work.id = 'trabajo';
-    var head = el('div', 'work-head', '<h2>Trabajo seleccionado</h2>');
-    var fl = el('div', 'filters'); fl.setAttribute('role', 'group'); fl.setAttribute('aria-label', 'Filtrar proyectos');
+    var head = el('div', 'work-head', '<h2>' + T('Trabajo seleccionado', 'Selected work') + '</h2>');
+    var fl = el('div', 'filters'); fl.setAttribute('role', 'group'); fl.setAttribute('aria-label', T('Filtrar proyectos', 'Filter projects'));
     CATS.forEach(function (c) {
       var n = c[0] === 'all' ? WORK.length : WORK.filter(function (p) { return (META[p.slug] || {}).cat === c[0]; }).length;
       if (!n) return;
@@ -107,8 +120,8 @@
     work.appendChild(grid); v.appendChild(work);
 
     var about = el('section', 'about'); about.id = 'sobre';
-    about.innerHTML = '<h2>Sobre mí</h2><div class="body">' + paras(bio) +
-      '<ul class="skills"><li>Dirección creativa</li><li>Branding</li><li>Campañas 360</li><li>Dirección de arte</li><li>Licencias y collabs</li><li>Ilustración y animación</li><li>Gestión de equipos</li><li>UX y procesos</li><li>Datos e IA aplicada</li></ul></div>';
+    about.innerHTML = '<h2>' + T('Sobre mí', 'About') + '</h2><div class="body">' + paras(bio) +
+      '<ul class="skills">' + (EN ? ['Creative direction', 'Branding', '360 campaigns', 'Art direction', 'Licensing & collabs', 'Illustration & animation', 'Team management', 'UX & processes', 'Data & applied AI'] : ['Dirección creativa', 'Branding', 'Campañas 360', 'Dirección de arte', 'Licencias y collabs', 'Ilustración y animación', 'Gestión de equipos', 'UX y procesos', 'Datos e IA aplicada']).map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul></div>';
     v.appendChild(about);
     v.appendChild(pressSection());
     swap(v);
@@ -140,7 +153,7 @@
   function pressSection() {
     var p = P.filter(function (x) { return x.links; })[0]; var s = el('section', 'press'); s.id = 'prensa';
     if (!p) return s;
-    s.innerHTML = '<h2>Prensa y menciones</h2><ol>' + p.links.map(function (l) {
+    s.innerHTML = '<h2>' + T('Prensa y menciones', 'Press and mentions') + '</h2><ol>' + p.links.map(function (l) {
       return '<li><a href="' + esc(l[3]) + '" target="_blank" rel="noopener"><span class="t">' + esc(l[0]) + '</span><span class="s">' + esc(l[1]) + '</span><span class="d">' + esc(l[2]) + '</span></a></li>';
     }).join('') + '</ol>';
     return s;
@@ -153,7 +166,7 @@
         if (!e.isIntersecting) return; io.unobserve(e.target);
         var b = e.target, end = +b.dataset.count, suf = b.dataset.suffix || '', t0 = performance.now();
         (function f(t) { var k = Math.min(1, (t - t0) / 1200), v = Math.round(end * (1 - Math.pow(1 - k, 3)));
-          b.textContent = v.toLocaleString('es-CL') + suf; if (k < 1) requestAnimationFrame(f); })(t0);
+          b.textContent = v.toLocaleString(EN ? 'en-US' : 'es-CL') + suf; if (k < 1) requestAnimationFrame(f); })(t0);
       });
     }, { threshold: .6 });
     [].forEach.call(nums, function (n) { io.observe(n); });
@@ -163,11 +176,11 @@
   function project(p) {
     var m = META[p.slug] || {}, v = el('div', 'view');
     lbList = [];
-    var head = el('section', 'proj-head', '<a class="back" href="#/">← Todo el trabajo</a><h1>' + esc(p.title) + '</h1>');
+    var head = el('section', 'proj-head', '<a class="back" href="#/">' + T('← Todo el trabajo', '← All work') + '</a><h1>' + esc(p.title) + '</h1>');
     v.appendChild(head);
     var cat = (CATS.filter(function (c) { return c[0] === m.cat; })[0] || ['', ''])[1];
     var meta = el('dl', 'meta');
-    [['Año', m.year], ['Rol', m.role], ['Marca / cliente', m.brand], ['Disciplina', cat]].forEach(function (r) {
+    [[T('Año', 'Year'), m.year], [T('Rol', 'Role'), m.role], [T('Marca / cliente', 'Brand / client'), m.brand], [T('Disciplina', 'Discipline'), cat]].forEach(function (r) {
       if (r[1] && r[1] !== '—') meta.appendChild(el('div', '', '<dt>' + r[0] + '</dt><dd>' + esc(r[1]) + '</dd>'));
     });
     if (meta.children.length) v.appendChild(meta);
@@ -193,7 +206,7 @@
       bl.appendChild(right); v.appendChild(bl);
     });
     var idx = WORK.indexOf(p), nx = WORK[(idx + 1) % WORK.length];
-    if (idx > -1) v.appendChild(el('a', 'next', '<span>Siguiente proyecto</span><b>' + esc(nx.title) + ' →</b>')).href = '#/' + nx.slug;
+    if (idx > -1) v.appendChild(el('a', 'next', '<span>' + T('Siguiente proyecto', 'Next project') + '</span><b>' + esc(nx.title) + ' →</b>')).href = '#/' + nx.slug;
     swap(v);
     document.title = p.title + ' — Clemente del Río';
   }
@@ -206,14 +219,14 @@
       if (im.video) {
         var vd = document.createElement('video'); vd.src = im.src; vd.muted = true; vd.loop = true; vd.autoplay = true; vd.playsInline = true; vd.setAttribute('muted', '');
         vd.onloadeddata = function () { d.classList.add('ok'); };
-        var s = el('span', 'snd', 'sonido');
-        d.onclick = function () { vd.muted = !vd.muted; s.textContent = vd.muted ? 'sonido' : 'silenciar'; };
+        var s = el('span', 'snd', T('sonido', 'sound'));
+        d.onclick = function () { vd.muted = !vd.muted; s.textContent = vd.muted ? T('sonido', 'sound') : T('silenciar', 'mute'); };
         d.appendChild(vd); d.appendChild(s);
       } else {
         var li = lbList.push(im) - 1;
-        var img = new Image(); img.alt = title + ' — imagen ' + (li + 1); img.loading = 'lazy'; img.decoding = 'async'; img.width = im.w; img.height = im.h;
+        var img = new Image(); img.alt = title + T(' — imagen ', ' — image ') + (li + 1); img.loading = 'lazy'; img.decoding = 'async'; img.width = im.w; img.height = im.h;
         img.onload = function () { d.classList.add('ok'); }; img.src = im.src;
-        d.tabIndex = 0; d.setAttribute('role', 'button'); d.setAttribute('aria-label', 'Ampliar ' + img.alt);
+        d.tabIndex = 0; d.setAttribute('role', 'button'); d.setAttribute('aria-label', T('Ampliar ', 'Enlarge ') + img.alt);
         d.onclick = function () { openLb(li); };
         d.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(li); } };
         d.appendChild(img);
@@ -230,7 +243,7 @@
     document.querySelectorAll('nav [data-nav]').forEach(function (a) { a.classList.toggle('on', a.dataset.nav === (h === 'sobre' || h === 'prensa' ? h : (h ? '' : 'work'))); });
     closeLb();
     if (bySlug[h] && !bySlug[h].hidden && !bySlug[h].links) { project(bySlug[h]); window.scrollTo(0, 0); }
-    else { document.title = 'Clemente del Río — Diseño, marca y procesos'; home(h === 'sobre' || h === 'prensa' || h === 'trabajo' ? h : null); if (!h) window.scrollTo(0, 0); }
+    else { document.title = T('Clemente del Río — Diseño, marca y procesos', 'Clemente del Río — Design, brand and processes'); home(h === 'sobre' || h === 'prensa' || h === 'trabajo' ? h : null); if (!h) window.scrollTo(0, 0); }
     main.focus({ preventScroll: true });
   }
   window.addEventListener('hashchange', route);
@@ -252,6 +265,17 @@
   var tx = null;
   lb.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
   lb.addEventListener('touchend', function (e) { if (tx == null) return; var dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); tx = null; });
+
+  // ---------- Language ----------
+  if (EN) {
+    [].forEach.call(document.querySelectorAll('[data-en]'), function (n) { n.textContent = n.getAttribute('data-en'); });
+    document.querySelector('meta[name="description"]').content = 'Clemente del Río (DERIOS): illustrator, designer and marketing manager based in Santiago, Chile. Campaigns, fashion editorials, collabs and workflow optimization with data and AI.';
+  }
+  var lgBtn = document.getElementById('lang');
+  if (lgBtn) {
+    lgBtn.dataset.on = EN ? 'en' : 'es';
+    lgBtn.onclick = function () { window.setLang(EN ? 'es' : 'en'); };
+  }
 
   // ---------- Chrome: header, progress, theme ----------
   var hdr = document.getElementById('top'), bar = document.getElementById('progress');
