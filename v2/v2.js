@@ -10,6 +10,7 @@
     'zy-x-alone-files': { cat: 'collab', year: '2022', role: 'Concepto, lanzamiento y POP', brand: 'Zoo York × Alonefiles' },
     'errante-x-pablo-del-cielo': { cat: 'collab', year: '2024', role: 'Concepción y gestión de proyecto', brand: 'Errante × Garfield × Pablo Delcielo' },
     'cobranding': { cat: 'collab', year: '2023–2026', role: 'Briefs, licencias y aprobaciones', brand: 'Zoo York · Errante · NGX · Paramount · VIZ Media · Los Pitufos', wide: true },
+    'tactica-comercial': { cat: 'marca', year: '2022–2026', role: 'Brief semanal de acciones comerciales', brand: 'Everlast · Zoo York · Errante · NGX · Origin' },
     'optimizacion': { cat: 'procesos', year: '2023–2026', role: 'Diseño de sistemas, datos e IA', brand: 'Sportex' },
     'gestion-equipos': { cat: 'procesos', year: '2019–2027', role: 'Liderazgo del área de Marketing', brand: 'Sportex · 5 marcas', wide: true, cover: '10.jpg', fit: 'contain' },
     'fun': { cat: 'ilustracion', year: '2012', role: 'Ilustración y animación', brand: 'Absolut Unique' },
