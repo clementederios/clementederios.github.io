@@ -4,6 +4,16 @@
   var content = document.getElementById('content');
   var lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCount = lb.querySelector('.lb-count');
   var current = [], idx = 0;
+  var EN = window.LANG === 'en';
+  // Language switch: keep the current project hash when changing language.
+  [].forEach.call(document.querySelectorAll('#lang a'), function (a) {
+    a.classList.toggle('on', a.dataset.l === (EN ? 'en' : 'es'));
+    a.addEventListener('click', function (e) { e.preventDefault(); try { localStorage.setItem('lang', a.dataset.l); } catch (x) {} location.href = location.pathname + location.hash; });
+  });
+  if (EN) {
+    var hi = document.querySelector('[data-i18n="hello"]'); if (hi) hi.textContent = 'Hi!';
+    document.querySelector('meta[name="description"]').content = 'Clemente del Río (DERIOS) — illustrator, designer and marketing manager based in Santiago, Chile.';
+  }
 
   P.forEach(function (p) {
     if (p.hidden) return;
@@ -97,9 +107,9 @@
           var v = document.createElement('video');
           v.src = im.src; v.width = im.w; v.height = im.h; v.playsInline = true;
           v.muted = true; v.loop = true; v.autoplay = true; v.preload = 'metadata';
-          v.setAttribute('muted', ''); v.title = 'Clic para activar / silenciar el sonido';
-          var s = document.createElement('span'); s.className = 'snd'; s.textContent = 'sonido';
-          d.addEventListener('click', function () { v.muted = !v.muted; s.textContent = v.muted ? 'sonido' : 'silenciar'; if (v.paused) v.play(); });
+          v.setAttribute('muted', ''); v.title = EN ? 'Click to toggle sound' : 'Clic para activar / silenciar el sonido';
+          var s = document.createElement('span'); s.className = 'snd'; s.textContent = EN ? 'sound' : 'sonido';
+          d.addEventListener('click', function () { v.muted = !v.muted; s.textContent = v.muted ? (EN ? 'sound' : 'sonido') : (EN ? 'mute' : 'silenciar'); if (v.paused) v.play(); });
           d.appendChild(v); d.appendChild(s);
           if (window.IntersectionObserver) {
             new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else v.pause(); }); }, { threshold: 0.25 }).observe(v);

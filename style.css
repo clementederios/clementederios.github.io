@@ -25,6 +25,8 @@ a:hover { text-decoration: underline; }
 .press .meta { display: block; color: var(--mute); font-size: 11px; }
 #side .links { margin: 18px 0 0; text-transform: uppercase; letter-spacing: .1em; font-size: 10px; }
 #side .contact { margin: 22px 0 0; font-size: 10px; }
+#side .lang { margin: 18px 0 0; font-size: 10px; letter-spacing: .1em; color: var(--mute); }
+#side .lang a.on { color: var(--ink); font-weight: 700; }
 
 #content { margin-left: var(--side); padding: 28px 28px 80px 10px; }
 #content .txt { max-width: 640px; margin: 0 0 26px; }
