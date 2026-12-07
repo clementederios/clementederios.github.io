@@ -30,6 +30,9 @@ nav a:hover::after, nav a.on::after { transform: scaleX(1); }
 nav .cta { border: 1px solid var(--fg); border-radius: 99px; padding: 6px 14px; }
 nav .cta::after { display: none; }
 nav .cta:hover { background: var(--fg); color: var(--bg); }
+nav .cv { background: var(--accent); color: #fff; border: 1px solid var(--accent); border-radius: 99px; padding: 6px 14px; font-weight: 700; }
+nav .cv::after { display: none; }
+nav .cv:hover { background: var(--fg); border-color: var(--fg); color: var(--bg); }
 .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 99px; background: none; padding: 3px; cursor: pointer; font-size: 11px; letter-spacing: .08em; }
 .lang span { padding: 4px 8px; border-radius: 99px; color: var(--mute); transition: background .25s, color .25s; }
 .lang[data-on="es"] span[data-l="es"], .lang[data-on="en"] span[data-l="en"] { background: var(--fg); color: var(--bg); }
