@@ -199,3 +199,8 @@ footer .small { grid-column: 1 / -1; margin: 30px 0 0; font-size: 12px; opacity:
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .gallery .it img, .gallery .it video { opacity: 1; transform: none; }
 }
+
+.copy ul.bul, .lede ul.bul { margin: 0 0 1em; padding-left: 1.1em; }
+.copy ul.bul li, .lede ul.bul li { margin: 0 0 .55em; line-height: inherit; }
+.copy ul.bul li::marker { color: var(--accent, currentColor); }
+.block .copy ul.bul { font-size: 17px; line-height: 1.55; max-width: 62ch; }

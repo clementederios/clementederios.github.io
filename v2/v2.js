@@ -1,5 +1,5 @@
 (function () {
-  var P = window.PROJECTS, IMG = '../img/';
+  var P = window.PROJECTS, IMG = window.IMG_BASE || '../img/', ROOT = window.ROOT_BASE != null ? window.ROOT_BASE : '../';
   var main = document.getElementById('main');
   var bySlug = {}; P.forEach(function (p) { bySlug[p.slug] = p; });
 
@@ -57,7 +57,14 @@
     if ((META[p.slug] || {}).wide) { var l = a.filter(function (x) { return x.w > x.h * 1.15; })[0]; if (l) return l; }
     return a[0];
   }
-  function paras(text) { return text.split(/\n\n+/).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join(''); }
+  function paras(text) {
+    return text.split(/\n\n+/).map(function (t) {
+      var lines = t.split('\n'), items = lines.filter(function (l) { return /^• /.test(l); });
+      if (!items.length) return '<p>' + esc(t) + '</p>';
+      return lines.filter(function (l) { return !/^• /.test(l); }).map(function (l) { return '<p>' + esc(l) + '</p>'; }).join('') +
+        '<ul class="bul">' + items.map(function (l) { return '<li>' + esc(l.slice(2)) + '</li>'; }).join('') + '</ul>';
+    }).join('');
+  }
 
   // ---------- Home ----------
   function home(anchor) {
@@ -202,7 +209,7 @@
       var parts = b.text.split(/\n\n+/), title = parts.shift();
       var bl = el('section', 'block');
       bl.innerHTML = '<div class="label"><span class="idx">' + String(i + 1).padStart(2, '0') + '</span><h2>' + esc(title) + '</h2></div>';
-      var right = el('div', 'copy', parts.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join(''));
+      var right = el('div', 'copy', paras(parts.join('\n\n')));
       var bi = parse(p.slug, b.images); if (bi.length) right.appendChild(gallery(bi, title));
       bl.appendChild(right); v.appendChild(bl);
     });
@@ -270,7 +277,7 @@
   // ---------- Language ----------
   if (EN) {
     [].forEach.call(document.querySelectorAll('[data-en]'), function (n) { n.textContent = n.getAttribute('data-en'); });
-    var cvl = document.getElementById('cvlink'); if (cvl) cvl.href = '../cv/Clemente-del-Rio-CV-en.pdf';
+    var cvl = document.getElementById('cvlink'); if (cvl) cvl.href = ROOT + 'cv/Clemente-del-Rio-CV-en.pdf';
     document.querySelector('meta[name="description"]').content = 'Clemente del Río (DERIOS): illustrator, designer and marketing manager based in Santiago, Chile. Campaigns, fashion editorials, collabs and workflow optimization with data and AI.';
   }
   var lgBtn = document.getElementById('lang');
