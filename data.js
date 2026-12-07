@@ -37,7 +37,7 @@ window.PROJECTS = [
         images: "61.jpg:1600x2400 62.jpg:1600x2400 63.jpg:1601x2400 64.jpg:1600x2400 65.jpg:1600x2400 66.jpg:2400x1600" },
       { text: "Zoo York x Ripley (2023)\n\nLínea exclusiva de Zoo York para Ripley en Verano 2023: colección y editorial propias para el retailer.",
         images: "67.jpg:1601x2400 68.jpg:1601x2400 69.jpg:1601x2400" },
-      { text: "Guías de estilo y aprobaciones\n\nTrabajo con las guías de marca internacionales de Zoo York (Iconix), los brand books de Everlast, NGX y Errante y las guías de estilo de cada licencia, como Garfield Artist Series o Beavis & Butt-Head. Cada pieza pasa por la aprobación del licenciante —producto, fotografía, digital y eventos— antes de salir. Ver también Errante x Pablo del Cielo y ZY x Alone Files." }
+      { text: "Guías de estilo y aprobaciones\n\nTrabajo con las guías de marca internacionales de las licencias globales Zoo York (Iconix) y Everlast, los brand books de NGX y Errante y las guías de estilo de cada licencia, como Garfield Artist Series o Beavis & Butt-Head. Cada pieza pasa por la aprobación del licenciante —producto, fotografía, digital y eventos— antes de salir. Ver también Errante x Pablo del Cielo y ZY x Alone Files." }
     ]
   },
   {

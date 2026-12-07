@@ -24,7 +24,7 @@ window.PROJECTS_EN = {
       "Errante x The Smurfs (2025–2026)\n\nTwo seasons of Smurfs capsules for Errante: character graphics with a streetwear twist and dark-studio editorials for e-commerce and social media.",
       "Errante x Garfield (2025–2026)\n\nAfter the collaboration with Pablo Delcielo, Garfield stayed on as an Errante license: the Summer 2025 capsule with orange backdrops and the Winter 2026 one, an editorial around the dinner table —lasagna included— that brings the character's humor to the shoot.",
       "Zoo York x Ripley (2023)\n\nA Zoo York line exclusive to Ripley for Summer 2023: its own collection and editorial for the retailer.",
-      "Style guides and approvals\n\nI work with Zoo York's international brand guidelines (Iconix), the Everlast, NGX and Errante brand books, and each license's style guide, such as Garfield Artist Series or Beavis & Butt-Head. Every piece goes through licensor approval —product, photography, digital and events— before it ships. See also Errante x Pablo del Cielo and ZY x Alone Files."
+      "Style guides and approvals\n\nI work with the international brand guidelines of the global licenses Zoo York (Iconix) and Everlast, the NGX and Errante brand books, and each license's style guide, such as Garfield Artist Series or Beavis & Butt-Head. Every piece goes through licensor approval —product, photography, digital and events— before it ships. See also Errante x Pablo del Cielo and ZY x Alone Files."
     ]
   },
   "zoo-york-30-years": {
