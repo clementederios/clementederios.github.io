@@ -11,7 +11,7 @@
     a.addEventListener('click', function (e) { e.preventDefault(); try { localStorage.setItem('lang', a.dataset.l); } catch (x) {} location.href = location.pathname + location.hash; });
   });
   if (EN) {
-    var hi = document.querySelector('[data-i18n="hello"]'); if (hi) hi.textContent = 'Hi!';
+    var hi = document.querySelector('[data-i18n="hello"]'); if (hi) hi.textContent = 'Hi!'; var cv = document.getElementById('cvlink'); if (cv) cv.href = 'cv/Clemente-del-Rio-CV-en.pdf';
     document.querySelector('meta[name="description"]').content = 'Clemente del Río (DERIOS) — illustrator, designer and marketing manager based in Santiago, Chile.';
   }
 

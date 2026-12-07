@@ -90,6 +90,16 @@ window.PROJECTS = [
     ]
   },
   {
+    slug: "ia-aplicada", title: "IA aplicada", big: true,
+    text: "IA aplicada. Uso la inteligencia artificial todos los días, de manera creativa y comercial a la vez: para leer el negocio con datos, para producir más y mejores piezas y para diseñar los procesos y herramientas del equipo. La IA amplía lo que una persona puede hacer; el criterio y la revisión siguen siendo humanos.",
+    blocks: [
+      { text: "Análisis comercial\n\nReportes que cruzan stock, venta y descuento de todas las marcas (MKT Radar y radar de stock) para decidir qué empujar cada semana; comparativos de temporada como el stock de tiendas en Black Week 2025 vs 2026; revisión de órdenes de compra de Zoo York y Everlast; frecuencia de publicación y reportes mensuales de redes. Bases que antes eran inmanejables se convierten en una pregunta concreta y una decisión." },
+      { text: "Producción creativa\n\nMailings, stories y piezas de campaña para Black Week, Cyber, Mix & Match y New In, producidas con IA sobre sistemas de diseño propios de cada marca (Errante, NGX y mi propia identidad DERIOS), con fondos POP y formatos para tienda. Un piloto de edición de fotos e-commerce con IA, con informe de resultados, y la evaluación de modelos de imagen y video —Nano Banana Pro, GPT Image, Seedream, Flux Kontext, Veo, Kling, Runway y Seedance— con criterios de fidelidad de producto, licencias y costo por pieza." },
+      { text: "Procesos y herramientas a medida\n\nDocumentos interactivos como el organigrama y la red de trabajo del área; propuestas de flujo (POP) en formato de presentación; asistentes y skills propios para tareas repetitivas, como el registro de canjes en la planilla de presupuesto; conectores con Microsoft 365, Planner y Basecamp para buscar, ordenar y resumir información del equipo; el sistema Excel–InDesign de catálogos; y este portafolio, migrado, editado y construido con IA, incluida su versión en inglés." },
+      { text: "Cómo lo uso\n\nCon un objetivo comercial claro, datos reales y revisión humana antes de publicar. Primero pruebo con metas medibles —por ejemplo, reducir a la mitad el tiempo de edición por SKU— y solo después escalo. Ver también Optimización de flujos y Gestión de equipos." }
+    ]
+  },
+  {
     slug: "fun", title: "Absolut Fun x Derios", sep: true,
     text: "Absolut Fun x Derios (2012). Exposición de animaciones ilustradas en Galería Ooops, Barrio Italia, durante diciembre de 2012: cerca de diez proyecciones animadas en sala. Inaugurada con un evento presentado por Absolut Unique, que auspició el proyecto.",
     images: "01.gif:720x480 02.gif:500x333 03.gif:500x333 04.gif:500x333 05.jpg:1440x1440 06.jpg:1440x1440 07.jpg:1440x1439 08.jpg:1440x1439"
