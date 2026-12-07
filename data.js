@@ -56,6 +56,15 @@ window.PROJECTS = [
     images: "01.jpg:1920x1920 02.jpg:1599x2400 03.jpg:1599x2400 04.jpg:1599x2400 05.jpg:1599x2400 06.jpg:1599x2400 07.jpg:1599x2400 08.jpg:1599x2400 09.jpg:1599x2400 10.jpg:1599x2400 11.jpg:1599x2400 12.jpg:1599x2400 13.jpg:2388x1668 14.jpg:2388x1668 15.jpg:1281x2405 16.jpg:1583x2110"
   },
   {
+    slug: "tactica-comercial", title: "Táctica comercial", big: true,
+    text: "Táctica comercial. Cada lunes armo y envío el brief de acciones comerciales de la semana para las cinco marcas: acciones cortas, con fecha, canal y responsable, pensadas para mover la venta de esa misma semana en tiendas, e-commerce, redes y wholesale.",
+    blocks: [
+      { text: "Brief semanal de acciones comerciales\n\nParto del insight de Retail Propio y de los datos de stock, venta y descuentos de cada marca. Con eso armo el brief en Planner —una tarea por marca y acción, con canal (web o tiendas), estado y fecha— y lo envío cada lunes con un resumen, la carpeta destino de las piezas y el calendario de acciones. Los encargados de canal validan la información, el equipo produce las piezas en el día y la semana cierra con una reunión comercial donde revisamos POP, pantallas y resultados.\n\nUn brief típico, semana 44: New In de las cargas 27, 28 y 29 (Everlast, Zoo York, NGX), Hours de poleras en tres marcas, poleras 3x $34.990 y POP de bolsos para tiendas Everlast, y actualización de la pizarra Origin en Costanera." },
+      { text: "Acciones con impacto real en la venta semanal\n\nNew In por carga, horas de descuento, packs 3x, precios gancho por categoría, sale, despacho gratis y fechas como Black Week y Cyber. Cada acción tiene un objetivo de venta concreto y se mide contra la semana y referencias comparables: lo que mueve la venta se repite y escala, lo que no, se descarta a la semana siguiente.\n\nPiezas de las semanas 42 a 48 de 2026: sliders web, ads, stories y POP para Everlast, Zoo York, Errante, NGX y Origin.",
+        images: "01.jpg:1131x1600 02.jpg:1080x1080 03.jpg:900x1600 04.jpg:1080x1080 05.jpg:1080x1080 06.jpg:1131x1600 07.jpg:1080x1080 08.jpg:1080x1080 09.jpg:1080x1080 10.jpg:1080x1080 11.jpg:900x1600 12.jpg:1131x1600 13.jpg:900x1600 14.jpg:1024x1024 15.jpg:864x1152 16.jpg:1600x617 17.jpg:1600x617" }
+    ]
+  },
+  {
     slug: "optimizacion", title: "Optimización de flujos", sep: true, big: true,
     text: "Optimización de flujos de trabajo. Datos, automatización e inteligencia artificial para que los equipos de marketing y producto decidan con más precisión y tengan más tiempo para lo creativo.",
     blocks: [
