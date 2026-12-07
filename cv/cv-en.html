@@ -2,125 +2,159 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clemente del Río — Resume</title>
 <style>
-@page { size: A4; margin: 10mm 12mm 9mm; }
+@page { size: A4; margin: 12mm 13mm 11mm; }
 :root { --ink:#111; --mute:#5c5c5c; --rule:#d6d6d2; --acc:#ff6600; }
 * { box-sizing: border-box; }
-body { margin: 0; font: 8.9pt/1.36 "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; }
-.page { max-width: 182mm; margin: 0 auto; }
-header { display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end; border-bottom: 2px solid var(--ink); padding-bottom: 4mm; }
-h1 { margin: 0; font-size: 22pt; line-height: .95; letter-spacing: -.03em; text-transform: uppercase; }
+body { margin: 0; font: 9pt/1.42 "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; }
+.page { max-width: 184mm; margin: 0 auto; }
+header { display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end; border-bottom: 2px solid var(--ink); padding-bottom: 3.5mm; }
+h1 { margin: 0; font-size: 23pt; line-height: .95; letter-spacing: -.03em; text-transform: uppercase; }
 h1 span { background: linear-gradient(transparent 62%, var(--acc) 62%); padding: 0 2px; }
-.role { margin: 2mm 0 0; font-size: 11pt; font-weight: 700; }
-.contact { text-align: right; font-size: 8.6pt; line-height: 1.55; }
+.role { margin: 2mm 0 0; font-size: 10.5pt; font-weight: 700; }
+.contact { text-align: right; font-size: 8.4pt; line-height: 1.55; }
 .contact a { color: var(--ink); text-decoration: none; }
-h2 { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); font-weight: 400; margin: 3.4mm 0 1.6mm; padding-bottom: .8mm; border-bottom: 1px solid var(--rule); }
-p { margin: 0 0 1.6mm; }
-.job { margin: 0 0 2.2mm; break-inside: avoid; }
+h2 { font-size: 7.8pt; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); font-weight: 400; margin: 4.5mm 0 2mm; padding-bottom: .8mm; border-bottom: 1px solid var(--rule); }
+p { margin: 0 0 1.5mm; }
+.company { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 1.5mm; }
+.company b { font-size: 11pt; } .company span { font-size: 8.2pt; color: var(--mute); }
+.job { margin: 0 0 3.2mm; break-inside: avoid; }
 .jh { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline; }
-.jh b { font-size: 10.2pt; }
-.jh span { font-size: 8.4pt; color: var(--mute); white-space: nowrap; }
-.co { font-size: 8.8pt; color: var(--mute); margin: 0 0 1mm; }
+.jh b { font-size: 10pt; }
+.jh span { font-size: 8.2pt; color: var(--mute); white-space: nowrap; }
+.co { font-size: 8.4pt; color: var(--mute); margin: 0 0 1.2mm; }
+.sub { font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); margin: 1.5mm 0 .8mm; }
 ul { margin: 0; padding-left: 4mm; }
-li { margin: 0 0 .5mm; }
+li { margin: 0 0 .7mm; }
+li b { font-weight: 700; }
+.indent { border-left: 2px solid var(--rule); padding-left: 4mm; margin-left: .5mm; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; }
-.tags { display: flex; flex-wrap: wrap; gap: .6mm 1.4mm; }
-.tags span { font-size: 8.6pt; } .tags span:not(:last-child)::after { content: " ·"; color: #999; }
+.tags span { font-size: 8.4pt; } .tags span:not(:last-child)::after { content: " · "; color: #999; }
 .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 3mm 0 0; }
-.kpis div { border-top: 2px solid var(--ink); padding-top: 1.5mm; }
+.kpis div { border-top: 2px solid var(--ink); padding-top: 1.4mm; }
 .kpis b { display: block; font-size: 13pt; letter-spacing: -.02em; }
-.kpis span { font-size: 7.8pt; color: var(--mute); }
+.kpis span { font-size: 7.6pt; color: var(--mute); }
 a { color: var(--ink); }
-@media print { html { zoom: .87; } .page { max-width: none; } }
+@media print { html { zoom: .9; } .page { max-width: none; } }
 @media screen { body { background: #f4f3ef; } .page { background: #fff; padding: 14mm; margin: 8mm auto; box-shadow: 0 2px 20px rgba(0,0,0,.08); } }
 </style></head><body><div class="page">
 
 <header>
   <div>
     <h1>Clemente<br><span>del Río</span> Briones</h1>
-    <p class="role">Marketing Manager · Brand, trade and commercial performance</p>
+    <p class="role">Marketing Manager · Brand, trade and commercial performance · Applied AI</p>
   </div>
   <div class="contact">
     Santiago, Chile<br>
     <a href="mailto:clementedelrio4@gmail.com">clementedelrio4@gmail.com</a><br>
-    <a href="https://clementederios.github.io/v2/?lang=en">clementederios.github.io</a><br>
-    <a href="https://www.linkedin.com/in/clemente-del-r%C3%ADo-briones-042931230/">linkedin.com/in/clemente-del-río-briones</a>
+    <a href="https://clementederios.github.io/?lang=en">clementederios.github.io</a> (EN/ES)<br>
+    <a href="https://www.linkedin.com/in/clemente-del-r%C3%ADo-briones-042931230/">linkedin.com/in/clemente-del-río-briones</a><br>
+    <a href="https://www.behance.net/clementedelrio">behance.net/clementedelrio</a>
   </div>
 </header>
 
 <div class="kpis">
-  <div><b>17+</b><span>years in design and brand</span></div>
-  <div><b>5</b><span>brands led (Everlast, Zoo York, Errante, NGX, Origin)</span></div>
-  <div><b>CLP 200M+</b><span>annual base budget</span></div>
+  <div><b>17+</b><span>years in design, brand and marketing</span></div>
+  <div><b>5</b><span>brands: Everlast, Zoo York, Errante, NGX, Origin</span></div>
+  <div><b>CLP 200M+</b><span>base budget, plus global license budgets</span></div>
   <div><b>300+</b><span>photo shoots directed (2023–2026)</span></div>
 </div>
 
 <h2>Profile</h2>
-<p>Marketing Manager with a BFA and a Master's in Illustration and more than 17 years bringing together design, brand strategy and commercial management. I lead marketing for a portfolio of global and local sports and lifestyle brands at Sportex. My work is data-based: I decide from commercial insights (stock, sales, discounts and store performance) in close relationship with the sales channels, and I design the processes, teams and AI tools that turn that information into actions with real impact on weekly sales.</p>
+<p>Marketing Manager with a creative foundation —BFA and Master's degree in Illustration— and more than 17 years bringing together design, brand strategy and commercial management. I lead marketing for a portfolio of global and local sports and lifestyle brands at Sportex. My work is data-based: I decide from commercial insights —stock, sales, discounts and what happens in store—, in close relationship with the sales channels, and I design the processes, teams and AI tools that turn that information into actions with real impact on weekly sales.</p>
+
+<h2>Experience</h2>
+
+<div class="company"><b>Sportex</b><span>Sports and lifestyle holding · Full-time · Feb 2019 – present · 7 yrs 11 mos</span></div>
+<div class="indent">
+
+<div class="job">
+  <div class="jh"><b>Marketing Manager</b><span>Feb 2026 – present · Santiago, on-site</span></div>
+  <p>I lead the strategic vision and commercial execution of a portfolio of leading sports and lifestyle brands. The role combines managing global brands such as Zoo York and Everlast with developing and consolidating the local brands Errante, NGX and Origin. I manage a base budget of CLP 200M+, boosted by international budgets for the global licenses, ensuring brand standards and business profitability in Chile.</p>
+  <p class="sub">Milestones and responsibilities</p>
+  <ul>
+    <li><b>Global brand management:</b> direction of Everlast and Zoo York (Iconix licenses) in the local market and execution of Zoo York's global campaigns.</li>
+    <li><b>Local brand development:</b> strategic positioning of Errante, NGX and Origin, driving their growth and connection with local consumers.</li>
+    <li><b>Weekly commercial tactics:</b> every Monday I build and send the brief of commercial actions for all five brands (Planner + commercial meeting with Retail): New In by load, discount hours, packs, hook prices, Black Week and Cyber, measured against that week's sales.</li>
+    <li><b>Data-driven decisions:</b> built MKT Radar, an AI-assisted weekly report crossing stock, sales and discounts across brands to decide what to communicate and where to push.</li>
+    <li><b>Licensing and collabs:</b> briefs, style guides and approvals with Paramount (Nickelodeon, MTV, Comedy Central, Paramount Pictures) and VIZ Media; ZY x Naruto, Zoo York's first anime collab.</li>
+    <li><b>Team management:</b> redesigned the marketing department for 2027 (8 people): roles with mission, KPIs and limits, documented workflows, work network, workload measurement and a 13-week AI experimentation roadmap.</li>
+    <li><b>International coordination:</b> operational coordination with the China office to align product development with market trends and timing.</li>
+    <li><b>Efficiency and budget:</b> ROI-focused resource management, supported by the modernization of digital processes between marketing and product.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="jh"><b>Director, Brand Strategy</b><span>Dec 2022 – Feb 2026 · 3 yrs 3 mos</span></div>
+  <p>Led the strategic vision and direction of Everlast, NGX, Zoo York and Errante, orchestrating integrated brand strategies and campaigns to strengthen their presence and growth, together with multidisciplinary teams and the product development office in China. Drove the implementation of management systems and digital platforms that modernized marketing and product development work.</p>
+  <p class="sub">Milestones</p>
+  <ul>
+    <li><b>Zoo York 30 Years:</b> project leader of the brand's global anniversary campaign (1993–2023): «30 years on the streets» concept, New York shoot with unlimited rights, rollout across social, web, point of sale, media and influencers, and the opening of the Zoo York store at Costanera Center.</li>
+    <li><b>Errante x Garfield x Pablo Delcielo (2024):</b> concept and project management from first sketches to point of sale; featured by Hypebeast Latam.</li>
+    <li><b>Fashion editorial 2023–2026:</b> 300+ shoots and 9,000+ images for Errante, Everlast, NGX and Zoo York, briefed, supervised and approved by me.</li>
+    <li><b>Catalog automation:</b> an Excel–InDesign system that lays out seasonal catalogs from the line plan; adopted across all brands and highlighted by commercial management for its impact on the sales process.</li>
+    <li><b>Digital processes:</b> campaign planning and briefs in Planner and process documentation in Basecamp, freeing creative time for the team.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="jh"><b>Marketing Director, Men's Division</b><span>Feb 2019 – Feb 2026 · 7 yrs 1 mo</span></div>
+  <p>Developed and supervised the brand strategy and campaigns connecting the holding's men's product lines with their market, leading marketing, strategic communications and planning teams, with a focus on KPIs and English-language coordination with licensors and global partners.</p>
+  <p class="sub">Milestones</p>
+  <ul>
+    <li><b>ZY x Alone Files (2022):</b> an upcycling capsule made from dead stock hand-painted by the artist, with lookbook, landing page and in-store POP.</li>
+    <li><b>Licensing collabs:</b> SpongeBob, South Park, Jackass, The Godfather, Hey Arnold!, Beavis and Butt-Head, The Smurfs, Garfield and Nick 90s (Angry Beavers, CatDog), plus an exclusive line for Ripley.</li>
+  </ul>
+</div>
+</div>
+
+<div class="job">
+  <div class="jh"><b>Freelance illustrator, designer and animator</b><span>Oct 2006 – present · hybrid</span></div>
+  <p class="co">Self-employed · <a href="https://www.behance.net/clementedelrio">Behance</a></p>
+  <p>Illustration, design and animation for marketing campaigns, from concept to final piece, combining traditional and digital techniques. Clients: Absolut (<i>Absolut Fun x Derios</i> exhibition, Galería Ooops, 2012), Ripley, Grolsch, Index and the Government of Chile.</p>
+</div>
+
+<div class="job">
+  <div class="jh"><b>Freelance Senior Designer</b><span>Jan 2019 – Feb 2025 · remote</span></div>
+  <p class="co">Boykot Providencia · art supplies store</p>
+  <p>Brand visual identity and marketing campaigns online and in store, with a sales-oriented content strategy built for the artistic community.</p>
+</div>
+
+<div class="job">
+  <div class="jh"><b>Design and production</b><span>Jan 2008 – Apr 2013 · freelance</span></div>
+  <p class="co">Pablo Neruda Foundation</p>
+  <p>Design and production of gift-shop products —from tees to tableware— inspired by Neruda's work, together with production and sales; several became best sellers.</p>
+</div>
+
+<div class="job">
+  <div class="jh"><b>Designer</b><span>Feb 2010 – Jul 2011 · full-time</span></div>
+  <p class="co">Casaideas</p>
+  <p>Design and production supervision of a children's toy line, from illustration to manufacturing with suppliers in China, meeting international quality and safety standards.</p>
+</div>
 
 <h2>Applied AI</h2>
 <ul>
   <li><b>Commercial analysis:</b> AI-assisted reports crossing stock, sales and discounts (MKT Radar, stock radar), season comparisons such as Black Week 2025 vs 2026, purchase-order reviews and social media metrics.</li>
-  <li><b>Creative production:</b> emails, stories and campaign pieces made with AI on top of per-brand design systems; an AI e-commerce photo-editing pilot and evaluation of image and video models (Nano Banana Pro, GPT Image, Flux, Veo, Kling, Runway).</li>
-  <li><b>Processes and custom tools:</b> interactive org chart and work network, custom assistants and skills (logging product trades in the budget), connectors with Microsoft 365, Planner and Basecamp, and this portfolio, built with AI. Always with human review.</li>
+  <li><b>Creative production:</b> emails, stories and campaign pieces made with AI on top of per-brand design systems; an AI e-commerce photo-editing pilot and evaluation of image and video models (Nano Banana Pro, GPT Image, Seedream, Flux, Veo, Kling, Runway, Seedance).</li>
+  <li><b>Processes and custom tools:</b> interactive org chart and work network, custom assistants and skills (logging product trades in the budget), connectors with Microsoft 365, Planner and Basecamp, and my portfolio, built with AI in Spanish and English. Always with human review.</li>
 </ul>
-<h2>Experience</h2>
-
-<div class="job">
-  <div class="jh"><b>Marketing Manager</b><span>Feb 2026 – present</span></div>
-  <p class="co">Sportex · sports and lifestyle holding · Santiago</p>
-  <ul>
-    <li>Lead marketing for Everlast, Zoo York (Iconix global licenses), Errante, NGX and Origin; CLP 200M+ base budget plus international license budgets.</li>
-    <li>Weekly brief of commercial actions for all five brands (Planner + Monday commercial meeting): New In, discount hours, packs, Black Week and Cyber, measured against weekly sales.</li>
-    <li>Built MKT Radar, an AI-assisted weekly report crossing stock, sales and discounts to decide what to communicate each week.</li>
-    <li>Redesigned the department for 2027 (8 people): roles with mission, KPIs and limits, documented workflows, work network and a 13-week AI roadmap.</li>
-    <li>Licensing and approvals with Paramount (Nickelodeon, MTV, Comedy Central, Paramount Pictures) and VIZ Media: ZY x Naruto, Zoo York's first anime collab.</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="jh"><b>Director, Brand Strategy</b><span>Dec 2022 – Feb 2026</span></div>
-  <p class="co">Sportex</p>
-  <ul>
-    <li>Brand strategy and campaigns for Everlast, NGX, Zoo York and Errante; coordination with the product development office in China.</li>
-    <li>Project leader of <i>Zoo York 30 Years</i>, the brand's global anniversary campaign, with a New York shoot and the opening of the Zoo York store at Costanera Center.</li>
-    <li>Errante x Garfield x Pablo Delcielo (2024), from first sketches to point of sale; featured by Hypebeast Latam.</li>
-    <li>Excel–InDesign system that automates seasonal catalogs from the line plan; adopted across all brands.</li>
-    <li>Fashion editorial 2023–2026: 300+ shoots and 9,000+ images, briefed, supervised and approved by me.</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="jh"><b>Marketing Director, Men's Division</b><span>Feb 2019 – Feb 2026</span></div>
-  <p class="co">Sportex</p>
-  <ul>
-    <li>Marketing strategy, communications and planning for the holding's men's brands.</li>
-    <li>ZY x Alone Files (2022): an upcycling capsule made from hand-painted dead stock, with lookbook, landing page and POP.</li>
-    <li>Licensing collabs: SpongeBob, South Park, Jackass, The Godfather, Hey Arnold!, Beavis and Butt-Head, The Smurfs and Nick 90s.</li>
-  </ul>
-</div>
-
-<div class="job">
-  <div class="jh"><b>Freelance illustrator, designer and animator</b><span>2006 – present</span></div>
-  <p class="co">Absolut (Absolut Fun x Derios exhibition, 2012), Ripley, Grolsch, Index, Government of Chile</p>
-</div>
-
-<p class="co" style="margin-top:-1mm"><b style="color:#111">Other:</b> Freelance Senior Designer, Boykot Providencia (2019–2025) · Design and production, Pablo Neruda Foundation (2008–2013) · Designer, Casaideas, toy line produced in China (2010–2011)</p>
 
 <div class="grid2">
   <div>
     <h2>Education</h2>
-    <p><b>Master's degree in Illustration</b> · Universidad Finis Terrae, 2007–2010</p>
-    <p><b>Bachelor of Fine Arts</b> · Universidad Finis Terrae, 2003–2006</p>
+    <p><b>Master's degree in Illustration</b><br>Universidad Finis Terrae · 2007–2010</p>
+    <p><b>Bachelor of Fine Arts (Visual Arts)</b><br>Universidad Finis Terrae · 2003–2006</p>
     <h2>Languages</h2>
     <p>Spanish (native) · English (fluent)</p>
   </div>
   <div>
     <h2>Skills</h2>
-    <div class="tags"><span>Brand strategy</span><span>Trade marketing</span><span>Commercial tactics</span><span>Licensing & collabs</span><span>Creative direction</span><span>Team management</span><span>Data & applied AI</span><span>Processes & UX</span><span>Planner · Basecamp · Excel</span><span>Illustrator · Photoshop · InDesign · After Effects</span></div>
+    <p class="tags"><span>Brand strategy</span><span>Strategic marketing</span><span>Trade marketing</span><span>Commercial tactics</span><span>Licensing & collabs</span><span>Creative and art direction</span><span>Team management</span><span>Planning & budgeting</span><span>KPIs & data analysis</span><span>Applied AI</span><span>Digital marketing</span><span>Processes & UX</span></p>
+    <h2>Tools</h2>
+    <p class="tags"><span>Illustrator</span><span>Photoshop</span><span>InDesign</span><span>After Effects</span><span>Excel</span><span>Planner</span><span>Basecamp</span><span>Claude and generative AI models</span></p>
   </div>
 </div>
 
-<h2>Portfolio and press</h2>
-<p>Portfolio: <a href="https://clementederios.github.io/v2/?lang=en">clementederios.github.io</a> (EN/ES) · Iconix International, «Zoo York Chile: a brand growth story» (2026) · Hypebeast Latam, Errante x Garfield x Pablo Delcielo (2024)</p>
+<h2>Press</h2>
+<p>Iconix International: «Zoo York Chile: a brand growth story» (2026) and «Zoo York activates urban culture in Santiago, Chile» (2025) · Hypebeast Latam: Errante x Garfield x Pablo Delcielo (2024) · Pousta: Clemente del Río x Absolut Unique (2012) · Artishock Revista (2011)</p>
 
 </div></body></html>
