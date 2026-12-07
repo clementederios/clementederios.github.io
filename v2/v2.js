@@ -13,6 +13,7 @@
     'tactica-comercial': { cat: 'marca', year: '2022–2026', role: 'Brief semanal de acciones comerciales', brand: 'Everlast · Zoo York · Errante · NGX · Origin' },
     'optimizacion': { cat: 'procesos', year: '2023–2026', role: 'Diseño de sistemas, datos e IA', brand: 'Sportex' },
     'gestion-equipos': { cat: 'procesos', year: '2019–2027', role: 'Liderazgo del área de Marketing', brand: 'Sportex · 5 marcas', wide: true, cover: '10.jpg', fit: 'contain' },
+    'ia-aplicada': { cat: 'procesos', year: '2024–2026', role: 'Análisis, producción creativa y herramientas con IA', brand: 'Sportex · DERIOS' },
     'fun': { cat: 'ilustracion', year: '2012', role: 'Ilustración y animación', brand: 'Absolut Unique' },
     'ripley': { cat: 'ilustracion', year: '—', role: 'Ilustración animada, campaña', brand: 'Ripley.cl' },
     'index': { cat: 'ilustracion', year: '—', role: 'Animación', brand: 'Index' },
@@ -24,7 +25,7 @@
   var ROLE_EN = {
     'zoo-york-30-years': 'Project leader, global campaign', 'editorial-moda': 'Creative direction and approval', 'zy-x-alone-files': 'Concept, launch and POP',
     'errante-x-pablo-del-cielo': 'Concept and project management', 'cobranding': 'Briefs, licensing and approvals', 'tactica-comercial': 'Weekly brief of commercial actions',
-    'optimizacion': 'Systems design, data and AI', 'gestion-equipos': 'Head of the Marketing department', 'fun': 'Illustration and animation', 'ripley': 'Animated illustration, campaign',
+    'optimizacion': 'Systems design, data and AI', 'gestion-equipos': 'Head of the Marketing department', 'ia-aplicada': 'Analysis, creative production and tools with AI', 'fun': 'Illustration and animation', 'ripley': 'Animated illustration, campaign',
     'index': 'Animation', 'grolschxfaxxi': 'Animation', 'format': 'Design and illustration'
   };
   if (EN) Object.keys(ROLE_EN).forEach(function (k) { if (META[k]) META[k].role = ROLE_EN[k]; });
@@ -269,6 +270,7 @@
   // ---------- Language ----------
   if (EN) {
     [].forEach.call(document.querySelectorAll('[data-en]'), function (n) { n.textContent = n.getAttribute('data-en'); });
+    var cvl = document.getElementById('cvlink'); if (cvl) cvl.href = '../cv/Clemente-del-Rio-CV-en.pdf';
     document.querySelector('meta[name="description"]').content = 'Clemente del Río (DERIOS): illustrator, designer and marketing manager based in Santiago, Chile. Campaigns, fashion editorials, collabs and workflow optimization with data and AI.';
   }
   var lgBtn = document.getElementById('lang');
