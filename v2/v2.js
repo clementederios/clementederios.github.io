@@ -14,6 +14,7 @@
     'optimizacion': { cat: 'procesos', year: '2023–2026', role: 'Diseño de sistemas, datos e IA', brand: 'Sportex' },
     'gestion-equipos': { cat: 'procesos', year: '2019–2027', role: 'Liderazgo del área de Marketing', brand: 'Sportex · 5 marcas', wide: true, cover: '10.jpg', fit: 'contain' },
     'ia-aplicada': { cat: 'procesos', year: '2024–2026', role: 'Análisis, producción creativa y herramientas con IA', brand: 'Sportex · DERIOS' },
+    'ia-creativa': { cat: 'marca', year: '2025–2026', role: 'Sistemas de diseño, dirección creativa e IA', brand: 'Errante · Zoo York · Everlast · NGX · Origin', cover: 'ds-zooyork.jpg' },
     'fun': { cat: 'ilustracion', year: '2012', role: 'Ilustración y animación', brand: 'Absolut Unique' },
     'ripley': { cat: 'ilustracion', year: '—', role: 'Ilustración animada, campaña', brand: 'Ripley.cl' },
     'index': { cat: 'ilustracion', year: '—', role: 'Animación', brand: 'Index' },
@@ -28,7 +29,7 @@
   var ROLE_EN = {
     'zoo-york-30-years': 'Project leader, global campaign', 'editorial-moda': 'Creative direction and approval', 'zy-x-alone-files': 'Concept, launch and POP',
     'errante-x-pablo-del-cielo': 'Concept and project management', 'cobranding': 'Briefs, licensing and approvals', 'tactica-comercial': 'Weekly brief of commercial actions',
-    'optimizacion': 'Systems design, data and AI', 'gestion-equipos': 'Head of the Marketing department', 'ia-aplicada': 'Analysis, creative production and tools with AI', 'fun': 'Illustration and animation', 'ripley': 'Animated illustration, campaign',
+    'optimizacion': 'Systems design, data and AI', 'gestion-equipos': 'Head of the Marketing department', 'ia-aplicada': 'Analysis, creative production and tools with AI', 'ia-creativa': 'Design systems, creative direction and AI', 'fun': 'Illustration and animation', 'ripley': 'Animated illustration, campaign',
     'index': 'Animation', 'grolschxfaxxi': 'Animation', 'format': 'Design and illustration'
   };
   if (EN) Object.keys(ROLE_EN).forEach(function (k) { if (META[k]) META[k].role = ROLE_EN[k]; });
