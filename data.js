@@ -91,6 +91,22 @@ window.PROJECTS = [
     ]
   },
   {
+    slug: "ia-creativa", title: "Sistemas de marca e IA", big: true,
+    text: "Sistemas de marca e IA. Con IA construí los sistemas de diseño de las cinco marcas que lidero en Sportex —Errante, Zoo York, Everlast, NGX y Origin—: paleta, tipografía, componentes, tono y reglas de composición, reunidos en un solo lugar. Sobre esa base produzco mailings, stories y material POP para impresión, y el equipo de e-commerce construye los sitios de cada marca. La IA propone y adapta; yo dirijo, selecciono y apruebo cada pieza.",
+    images: "ds-zooyork.jpg:1600x1000",
+    blocks: [
+      { text: "Cinco sistemas de diseño\n\nCada sistema parte del brand book y de las reglas del licenciante cuando corresponde, y se convierte en tokens de color, tipografía, espaciado y componentes que la IA usa como base. Así cada pieza nueva parte de la marca y no de cero: Errante con su rojo y Futura, Zoo York con Anton y su amarillo, Everlast con Oswald y dorado, NGX con Catelyn y rose gold, Origin con su azul.",
+        images: "ds-errante.jpg:1600x1000 ds-everlast.jpg:1600x1000 ds-ngx.jpg:1600x1000 ds-origin.jpg:1600x1000" },
+      { text: "Piezas hechas con los sistemas: mailings\n\nBlack Week y Mix & Match para cuatro marcas, diseñados en Claude sobre cada sistema. Mismo flujo para todas —brief, fotos de la campaña, variantes y aprobación—, con la tipografía, la paleta y el tono de cada marca.",
+        images: "mailings.jpg:1364x898" },
+      { text: "Material POP para impresión\n\nAfiches de Navidad «Poleras desde $16.990» para Zoo York (70 × 50 cm) y Everlast (50 × 70 cm). Las fotos se generaron con Nano Banana 2; la diagramación, tipografía y paleta salen de cada sistema.", images: "pop-poleras-navidad.jpg:1800x836" },
+      { text: "Sitios e-commerce\n\nLas páginas de Zoo York, Everlast, NGX y Errante fueron construidas por el equipo de e-commerce usando estos sistemas: los mismos colores, tipografías y componentes que usan los mailings y el material de tienda, para que la marca se vea igual en todos los canales.",
+        images: "web-zooyork.jpg:1192x860 web-everlast.jpg:1192x860 web-ngx.jpg:1192x860 web-errante.jpg:1192x860" },
+      { text: "Fotos e-commerce con IA\n\nPrimero probamos la generación completa: tres herramientas (Botika, FASHN y Photoroom) con los mismos productos y las cinco vistas de la guía de Everlast —frente, espalda, detalle, look completo y editorial—. Comparamos fidelidad de la prenda, consistencia de la modelo, encuadre y resolución. La decisión fue seguir fotografiando y usar la IA donde más aporta: la edición.\n\nCómo editamos hoy: partimos del RAW de la sesión y de una foto ya aprobada de la temporada como referencia de estilo. En Google Flow, con Nano Banana, se deja el fondo de estudio uniforme, se limpia el set, se iguala color y exposición a la referencia y se encuadra cada vista. Una segunda pasada asegura un fondo plano del mismo tono en todo el catálogo, y una persona revisa piel, cara y color de la prenda antes de publicar. Aprendimos a usar cada modelo para lo que hace mejor: uno para fondos, otro para cambios que deben respetar a la modelo.\n\nResultado: de 10–20 códigos editados por día a más de 80 en una noche.",
+        images: "piloto-modelos-ia.jpg:962x797" }
+    ]
+  },
+  {
     slug: "ia-aplicada", title: "IA aplicada", big: true,
     text: "IA aplicada. Diseño sistemas en los que la inteligencia artificial trabaja dentro de un proceso de negocio real: un problema medible, datos concretos, un flujo con responsables claros y un control de calidad humano. No uso la IA para producir piezas sueltas más rápido, sino para rediseñar cómo un área de marketing decide, produce y mide. Hoy lo aplico en una operación de retail con cinco marcas de vestuario y calzado deportivo y urbano —Everlast, Zoo York, Errante, NGX y Origin— y un equipo de ocho personas.",
     blocks: [
