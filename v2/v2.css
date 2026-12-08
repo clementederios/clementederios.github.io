@@ -203,6 +203,24 @@ footer .small { grid-column: 1 / -1; margin: 30px 0 0; font-size: 12px; opacity:
   .gallery .it img, .gallery .it video { opacity: 1; transform: none; }
 }
 
+/* Versions (profiles.js) */
+.hero h1.long { font-size: clamp(36px, 5.2vw, 84px); max-width: 17ch; line-height: 1; }
+.ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.ctas .btn { margin-top: 0; }
+.btn.ghost { background: none; color: var(--fg); border: 1px solid var(--fg); }
+.btn.ghost:hover { background: var(--fg); color: var(--bg); }
+.summary { margin: 30px var(--pad) 0; padding: clamp(20px, 3vw, 34px); background: var(--card); border-radius: 4px; border-left: 3px solid var(--accent); }
+.summary h2 { margin: 0 0 16px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); font-weight: 400; }
+.summary dl { margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(16px, 2.4vw, 32px); }
+.summary dt { font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+.summary dd { margin: 0; font-size: 15px; line-height: 1.45; }
+.creative .hero h1 em { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -.03em; }
+.creative .hero h1 { max-width: 12ch; }
+.creative .brand { letter-spacing: .02em; }
+.creative .card h3 { font-size: 22px; }
+@media (max-width: 900px) { .summary dl { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .summary dl { grid-template-columns: 1fr; } }
+
 .copy ul.bul, .lede ul.bul { margin: 0 0 1em; padding-left: 1.1em; }
 .copy ul.bul li, .lede ul.bul li { margin: 0 0 .55em; line-height: inherit; }
 .copy ul.bul li::marker { color: var(--accent, currentColor); }
